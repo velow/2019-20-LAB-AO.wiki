@@ -18,7 +18,7 @@
 
 ### Sesión 10
 
-Solución a los ejercicios de la [Sesión de laboratorio L12:5-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L12:-Practica-5)
+Solución a los ejercicios de la [Sesión de laboratorio L12:5-1](https://github.com/velow/2019-20-LAB-AO/wiki/L12:-Practica-5)
 
 #### Ejercicio 1
 
@@ -924,7 +924,7 @@ imprimir:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P2.png)
 
 # Práctica 2: Soluciones a los ejercicios
 
@@ -48,7 +48,7 @@
 
 ### Sesión 4
 
-Solución a los ejercicios de la [Sesión de laboratorio L4:2-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L4:-Practica-2)
+Solución a los ejercicios de la [Sesión de laboratorio L4:2-1](https://github.com/velow/2019-20-LAB-AO/wiki/L4:-Practica-2)
 
 #### Ejercicio 1
 
@@ -95,7 +95,7 @@ Al ejecutar el programa, observamos que los **4 elementos de la tabla**, que tie
 valores 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA se han **cargado** en los
 **registros** x10, x11, x12 y x13 respectivamente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej01-1.png)
 
 Este programa nos enseña **cómo definir una tabla** y **cómo acceder** de manera sencilla a sus elementos, usando **identificadores**. Si en vez de el identificador utilizásemos directamente los números de desplazamiento, el programa sería mucho más difícil de entender. Somo humanos. Necesitamos que los programas tengan información para humanos
 
@@ -167,7 +167,7 @@ tabla:	.word 0xBEBECAFE, 0xFACEB00C, 0x00FABADA, 0xCACABACA
 
 Al **ensamblar** y **ejecutar** el programa, comprobamos que los **4 elementos de memoria** están incrementados en 1 unidad:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej03-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej03-1.png)
 
 * 0xBEBECAFE --> 0xBEBECAFF
 * 0xFACEB00C --> 0xFACEB00D
@@ -213,7 +213,7 @@ bucle:
 
 Al **simularlo paso a paso** vemos cómo la ventana inferior cambia y nos muestra la **zona de E/S** (MMIO). Ahí está nuestro contador, incrementándose de 10 en 10
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej04-1.gif)
 
 #### Ejercicio 5
 
@@ -251,7 +251,7 @@ bucle:
 
 Lo **ensamblamos** y lo **ejecutamos paso a paso**. Observamos cómo se van **encendido los segmentos** del display
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej05-1.gif)
 
 Para **ciertos valores** del contador, obtenemos **dígitos** y **letras reconocibles**:
 
@@ -315,7 +315,7 @@ Así, para que aparezca el **dígito 3** hay que encender los segmentos a,b,c,d 
 
 Al ejecutarlo, vemos el **dígito 3** en el display:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej06-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej06-1.png)
 
 Calculamos el valor para el resto de dígitos que nos piden, y los **almacenamos como constantes**. Cambiando la constante que cargamos en el registro x6 comprobamos el número que sale en el display. Este programa de prueba está pensado para probar sólo un valor cada vez que se ejecuta
 
@@ -421,7 +421,7 @@ tabla:
 ```
 Lo **ensamblamos** y lo ejecutamos paso a paso. Vemos cómo aparece la cuenta del 1 al 4 en el display
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej07-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej07-1.gif)
 
 #### Ejercicio 8
 
@@ -528,7 +528,7 @@ tabla:  .word DIG0  #-- E1
 
 En esta **animación** lo vemos en **funcionamiento**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej08-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej08-1.gif)
 
 #### Ejercicio 9
 
@@ -635,7 +635,7 @@ repetir:
 
 Lo **simulamos** a **baja velocidad** (3 instrucciones por segundo) y vemos la cuenta atrás...
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej09-1.gif)
 
 
 #### Ejercicio 10
@@ -712,11 +712,11 @@ repetir:
 
 Este es el aspecto que tiene la **animación** al ejecutar el programa a **baja velocidad**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej10-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-4/Ej10-1.gif)
 
 ### Sesión 5
 
-Solución a los ejercicios de la [Sesión de laboratorio L5:2-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L5:-Practica-2)
+Solución a los ejercicios de la [Sesión de laboratorio L5:2-2](https://github.com/velow/2019-20-LAB-AO/wiki/L5:-Practica-2)
 
 #### Ejercicio 1
 
@@ -764,7 +764,7 @@ Recuerda que se puede hacer de muchas formas, tantas como programadores haya :wi
 
 Comprobamos que el **cálculo es correcto**. En el **registro t5** se almacena el **resultado final**, que es **29**, para los valores iniciales: a=10, b=20 y c=30
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-1.png)
 
 Desde el terminal de **python** comprobamos rápidamente que esto es así, con estos comandos:
 
@@ -774,7 +774,7 @@ f = (2*a - b) + c - 1
 f
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-01-2.png)
 
 #### Ejercicio 2
 
@@ -831,7 +831,7 @@ Activamos la opción *Setting/pop up dialog...* para que sea más fácil. Lo eje
 
 En esta **animación** se muestra el programa en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-1.gif)
 
 2. Desde la **consola** ejecutamos el programa de esta forma:
 
@@ -844,7 +844,7 @@ RARS 1.3  Copyright 2003-2019 Pete Sanderson and Kenneth Vollmar
 30
 Program terminated by calling exit
 ```
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-02-2.png)
 
 
 #### Ejercicio 3
@@ -923,11 +923,11 @@ variables:
 
 Al ejecutarlo, comprobamos que efectivametne las variables contienen lo que ha introducido el usuario, y el resultado de la suma:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-03-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-03-1.png)
 
 En esta **animación** se muestra en funcionamento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-03-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-03-2.gif)
 
 #### Ejercicio 4
 
@@ -995,11 +995,11 @@ En el **ejercicio 1** se nos pidió que evaluásemos la **expresión** f = (2*a 
 ```
 Si se prueba con los valores 10,20 y 30, obtenemos el valor 29, que se mostró que es correcto
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-1.png)
 
 En esta **animación** se muestra el programa completo en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-04-2.gif)
 
 #### Ejercicio 5
 
@@ -1036,11 +1036,11 @@ En este programa hay que **pedir** un **número entero** al usuario, usando el s
 
 Hacemos una **comprobación** introduciendo el **número 255**, que hace que se enciendan **todos los segmentos** y el punto
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-1.png)
 
 En esta **animación** lo vemos en funcionamiento. Se ejecuta dos veces, una introduciendo **255** y la otra **79**, que se corresponde con el **dígito 3**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-05-2.gif)
 
 Esta es una forma **fácil** de experimentar con el display de 7 segmentos, y **comprobar** si un valor calculado efectivamente activa los segmentos que se quiere
 
@@ -1177,7 +1177,7 @@ datos:
 
 En esta **animación** se muestra en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-06-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-06-2.gif)
 
 #### Ejercicio 7
 
@@ -1228,11 +1228,11 @@ bucle:
 
 Tras ejecutarlo con el **Breakpoint**, vemos en la consola cómo aparecen los números del 1 al 10, que estaban en la memoria. Luego se imprimen ceros, que es lo que hay en las posiciones de memoria consecutivas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-1.png)
 
 En esta **animación** lo vemos en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-07-2.gif)
 
 #### Ejercicio 8
 
@@ -1284,11 +1284,11 @@ bucle:
 
 Lo **ejecutamos** bien paso a paso (con Breakpoints) o bien a velocidad lenta y vemos cómo en la consola va apareciendo la **serie de Fibonacci**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-1.png)
 
 En esta **animación** se muestra en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-08-2.gif)
 
 #### Ejercicio 9
 
@@ -1327,11 +1327,11 @@ bucle:
 
 Después de haber introducido estos 4 caracteres: 'h', 'o', 'l' y 'a', en la **consola** veremos su siguiente letra en el alfabeto
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-1.png)
 
 En esta **animación** se muestra en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-09-2.gif)
 
 #### Ejercicio 10
 
@@ -1381,15 +1381,15 @@ bucle:
 
 Esto es lo que sale en la **consola**, tras **11 iteraciones**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-1.png)
 
 Y en esta **animación** lo vemos en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-2.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-05/Ej-10-2.gif)
 
 ### Sesión 6
 
-Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L6:-Practica-2)
+Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.com/velow/2019-20-LAB-AO/wiki/L6:-Practica-2)
 
 #### Ejercicio 1
 
@@ -1407,17 +1407,17 @@ Solución a los ejercicios de la [Sesión de laboratorio L6:2-3](https://github.
 
 2. **Ensamblamos** el programa y observamos el contenido de la **segunda palabra**. En hexadecimal es: **0x3120616e**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-1.png)
 
 Si la vemos en **ASCII**, su contenido es: **1 an**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-2.png)
 
 3. Lo podemos contar de varias formas. Una es contando los **caracteres** que hay en las cadenas, contabilizando también los **'\0**' de terminación de cada cadena. Así cada cadena tiene en total 9 bytes, y como hay 3 cadenas, nos sale un total de 9 * 3 = **27 bytes**
 
 También lo podemos contador directamente en el segmento de datos:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-3.png). Vemos que hay 6 palabras completas (6 * 4 = 24 bytes) más 3 bytes de la ultima palabra. Que hacen un total de 27 bytes
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej01-3.png). Vemos que hay 6 palabras completas (6 * 4 = 24 bytes) más 3 bytes de la ultima palabra. Que hacen un total de 27 bytes
 
 4. Las **cadenas** se almacenan carácter a carácter, cada uno en una dirección consecutiva, y terminado en '\0'. Por tanto, en la **memoria** tendremos esto:
 
@@ -1517,7 +1517,7 @@ cad2:	.string "Adios\n"
 ```
 Al **ensamblarlo** y ejecutarlo vemos las **cadenas** en la consola:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej02-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej02-1.png)
 
 #### Ejercicio 3
 
@@ -1635,23 +1635,23 @@ texto:	.space MAX
 
 2. Cuando se introduce la cadena "Búsca el carácter X", el **carácter 'X'** está almacenado en la **dirección 0x10010045**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej04-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej04-1.png)
 
 #### Ejercicio 5
 
 1. La cadena ocupa 5 bytes (4 caracteres + el \0). A continuación hay definidos 4 bytes, por lo que el **tamaño total** es de 5 + 4 = **9 bytes**. Esta es la posición de los elementos en el segmento de datos:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-1.png)
 
 2. En total los datos ocupan **3 palabras**, aunque de la última sólo se usa un bytes
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-2.png)
 
 3. Los **bytes almacenados**, en orden, son '1','2','3','4','\0',0xAA,0xBB,0xCC, 0xDD
 
 4. Al ejecutarlo se produce un **error en tiempo de ejecución** (una excepción). Estos errores se consideran graves, porque se aborta el programa por completo. En concreto, es un error de alineamiento de palabras
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej05-3.png)
 
 5. Como no está claro el propósito del programa, porque el programador **no ha puesto comentarios**, vamos a analizar las diferentes alternativas. El error es debido a que se está intentando **leer la palabra** que está en la **direcciónn 0x10010005**, que **NO** está alineada. Una solución es alinearla, colocando **.align 2**:
 
@@ -1857,11 +1857,11 @@ v3:	.byte 0xEA
 
 Al **ensamblarlo**, el segmento de datos contiene los **valores iniciales**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej08-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej08-1.png)
 
 Al **ejecutarlo**, se incrementan las tres variables, y lo vemos en la **memoria**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej08-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej08-2.png)
 
 #### Ejercicio 9
 
@@ -1907,7 +1907,7 @@ bucle:	#-- Escribir contadores en los puertos de salida de los displays
 
 Lo **ensamblamos** y lo **ejecutamos a baja velocidad**, para ver los **segmentos de los displays**. En esta **animación** lo vemos en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej09-1.gif)
 
 #### Ejercicio 10
 
@@ -1956,14 +1956,14 @@ bucle:
 
 En esta **animación** se muestra en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej10-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-06/Ej10-1.gif)
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

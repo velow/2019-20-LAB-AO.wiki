@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Portada/Portada.png)
 
 # Sesión Laboratorio 10: Práctica 4-2
 
@@ -92,7 +92,7 @@ Ya sabemos **dividir** nuestros programas en **dos partes**: el **programa princ
 
 Para abordar **problemas más complejos**, nos gustaría poder **dividir la subrutina**, a su vez, en **más subrutinas**. Así, tenemos una serie de **subrutinas encadenadas**, unas llamando a otras. Cada vez que llamamos a una subrutina, decimos que **descendemos un nivel de profundidad**. El **programa principal** está en el **Nivel de profundidad 0**. Al llamar a una subrutina, estamos en el **nivel 1**. Si desde el nivel 1, llamamos a otra subrutina, estaremos en el **nivel de pofundidad 2**. Y así sucesivamente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/niveles-01.png)
 
 El **número de niveles** depende del número total de funciones en las que se haya particionado el problema y de cómo están organizadas. Es algo que define el **jefe de proyecto**. Nosotros en esta asignatura nos limitaremos a implementar las subrutinas tal cual nos las pidan
 
@@ -474,7 +474,7 @@ Cuando desde el **programa principal** llamamos a una subrutina que está en el 
 
 Pero ¿qué ocurre si desde esta subrutina de **nivel 1** llamamos a su vez a otra de **nivel 2**?
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/niveles-02.png)
 
 Ahora es necesario **recordar 2 direcciones de retorno**. Una es la de retorno al **nivel 0** (programa principal), y la otra es la del retorno al **nivel 1**. La subrutina de nivel 2 es una función hoja, que no llama a ninguna otra, por lo que no tiene que recordar nada
 
@@ -641,7 +641,7 @@ Hemos visto que las **subrutinas** necesitan una **zona de memoria propia** para
 
 Este **trozo de memoria** asignado a cada subrutina lo podemos visualizar de esta forma:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/niveles-03.png)
 
 Sería una posible implementación. Sin embargo, es un gasto excesivo de memoria el asignar una zona a cada subrutina. Si tenemos muchas subrutinas, necesitaríamos mucha memoria
 
@@ -649,7 +649,7 @@ Sería una posible implementación. Sin embargo, es un gasto excesivo de memoria
 
 En esta figura está representada esta **idea** de un **trozo de memoria** por cada **nivel** de profundidad
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/niveles-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/niveles-04.png)
 
 El **puntero de pila**, SP, apunta siempre a la **cima de la pila**. Se usa como dirección base para el almacenamiento de la subrutina de cada nivel. Así, cuando el programa principal llama a la primera subrutina, esta **decrementa** el puntero de pila y deposita la información que necesita guardar en esa zona. Al llamar al siguiente nivel, este puntero se vuelve a **decrementar** y esa zona es la usada por la subrutina de segundo nivel.
 
@@ -661,7 +661,7 @@ La **pila** es una **zona de memoria** disponible para asignar a las **subrutina
 
 La pila se sitúa en las **zonas altas** de la memoria y crece hacia las direcciones bajas. Su **tamaño es variable**. Inicialmente es de 0 palabras. Cada vez que una subrutina necesita la pila, crea su zona en ella, incrementando el tamaño. Al terminar de ejecutarse la subrutina se recupera el espacio. Este es el **mapa de memoria**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/pila-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/pila-01.png)
 
 Para **gestionar** la pila se usa el **registro sp** (stack pointer, X2). NO SE PUEDE USAR PARA OTRA COSA. Su uso es exclusivo para la pila. El registro sp apunta siempre a la **cima** de la pila: su último elemento introducido
 
@@ -671,7 +671,7 @@ Cada vez que una **subrutina** necesita usar la pila, tiene reservar espacio. Es
 
 Así, si hay varias **subrutinas encadenadas**, la pila **crecerá**. Cada zona de la pila es exclusiva de cada subrutina. En este dibujo se muestra el crecimiento de la pila cuando se han **encadenado N subrutinas**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L09/pila-02.png)
 
 El **esquema de creación** de la pila será siempre el mismo, aunque el **tamaño** se puede variar: Se decrementa el registro sp al comenzar, y se vuelve a su valor original antes de retornar
 
@@ -711,7 +711,7 @@ ret
 
 Este es el **aspecto de la pila** de una subrutina de **nivel 1**: tiene espacio para guardar **4 palabras**. En la superior está almacenada la dirección de retorno (registro ra) y el **puntero de pila** apunta a la posición más baja
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/pila-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/pila-02.png)
 
 Si necesitamos una pila de mayor tamaño, usamos unas de **32 bytes**:
 
@@ -730,7 +730,7 @@ ret
 
 El mapa de los offset es el siguiente. Ahora tenemos espacio para guardar **8 palabras**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L09/pila-03.png)
 
 ### Ejemplo: Llamada a subrutina del nivel 2
 
@@ -1255,13 +1255,13 @@ tarea1:
 
 El **ejecutar** el programa principal, se obtiene esto en la **consola**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej03-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej03-02.png)
 
 Modificar la **función tarea1()** para que imprima el mensaje, llame a la **función tarea2()**, definida en otro fichero separado, imprima de nuevo el mensaje y termine. La función tarea2() imprime el mensaje "    Tarea2" y termina
 
 Al **ejecutar** el **nuevo programa**, la salida por **consola** debe ser como esta:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej03-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej03-01.png)
 
 
 ### Ejercicio 4
@@ -1270,7 +1270,7 @@ Al **ejecutar** el **nuevo programa**, la salida por **consola** debe ser como e
 
 Esta es una **animación** del funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej04-1.gif)
 
 ### Ejercicio 5
 
@@ -1278,7 +1278,7 @@ Esta es una **animación** del funcionamiento
 
 En esta **animació**n se muestra el fucionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/EJ05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/EJ05-1.gif)
 
 La función **mult2(num)** tiene como **parámetro de entrada** el número que se quiere multiplicar por dos. Como **salida**, devuelve por a0 el número multplicado por dos
 
@@ -1292,7 +1292,7 @@ La función **mult2(num)** tiene como **parámetro de entrada** el número que s
 
 * El **programa principal** pide al usuario que introduzca las coordenadas x,y  y luego llama a la función operar()
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej06-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej06-1.gif)
 
 
 ### Ejercicio 7
@@ -1301,7 +1301,7 @@ La función **mult2(num)** tiene como **parámetro de entrada** el número que s
 
 El **programa principal** llamará a la función **operar(x,y,10,100)**, usando los valores constantes 10 y 100 para el incremento de la x y la y respectivamente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej07-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej07-1.gif)
 
 ### Ejercicio 8 
 
@@ -1313,7 +1313,7 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 * El **programa principal** pide al usuario que introduzca el carácter, la anchura y la altura. Luego llama a box() co nestos parámetros para imprimir el rectángulo en la consola. Por último termina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej08-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej08-1.gif)
 
 ### Ejercicio 9
 
@@ -1323,7 +1323,7 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 * El **programa principal** pide al usuario una **cadena**, luego un **prefijo** y finalmente un **sufijo**. Mediante llamadas a la función concat() debe construir una cadena formada por el **prefijo-cadena-sufijo**. Esta cadena se imprimirá en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej09-1.gif)
 
 ### Ejercicio 10
 
@@ -1335,14 +1335,14 @@ El **programa principal** llamará a la función **operar(x,y,10,100)**, usando 
 
 * El **programa principal** pide al usuario que introduzca una cadena inicial y la clave. Imprime primero la cadena sin cifrar. Luego llama a cifrar() y la imprime cifrada. Después llama a descifrar() y la imprime descifrada. Finalmente termina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L10/Ej10-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L10/Ej10-1.gif)
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

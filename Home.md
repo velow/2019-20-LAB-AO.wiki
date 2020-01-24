@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Portada/portada.png)
 
 |
 Este curso está refenciado en el [índice de materiales educativos](https://riscv.org/educational-materials/) de la [Fundación RISCV](https://riscv.org/) |
@@ -26,7 +26,7 @@ La asignatura de **arquitectura de computadores** de la [ETSIT-URJC](https://www
 
 Este es un curso **totalmente práctico**. Para realizarlo necesitarás un **ordenador** (con cualquier sistema operativo) y el [simulador RARs](https://github.com/TheThirdOne/rars)
 
-El curso lo debes seguir de manera **secuencial**, empezando por la [sesión 1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1). Los conceptos se introducen de forma práctica, uno tras otro. En cada nueva sesión aparecen conceptos que se apoyan en los anteriores
+El curso lo debes seguir de manera **secuencial**, empezando por la [sesión 1](https://github.com/velow/2019-20-LAB-AO/wiki/L1:-Practica-1). Los conceptos se introducen de forma práctica, uno tras otro. En cada nueva sesión aparecen conceptos que se apoyan en los anteriores
 
 Antes de pasar a la siguiente sesión, intenta hacer los **ejercicios propuestos**. En el apartado de soluciones encuentrarás las soluciones, comentadas. Pero recuerda, para dominar algo y comprenderlo perfectamente hay que practicarlo. Y mucho. Haz los ejercicios
 
@@ -70,7 +70,7 @@ Este es el primero. Haz click en la imagen para verlo
 
 # Curso libre, hecho con herramientas libres
 
-Todo el contenido de este curso: programas, imágenes, texto... está publicado con una **licencia libre**. En el [repositorio](https://github.com/myTeachingURJC/2019-20-LAB-AO/tree/master/wiki) encontrarás los **ficheros fuente** de todas las **figuras** (formato SVG), así como todos los **ficheros** con el código de los ejemplos y los ejercicios
+Todo el contenido de este curso: programas, imágenes, texto... está publicado con una **licencia libre**. En el [repositorio](https://github.com/velow/2019-20-LAB-AO/tree/master/wiki) encontrarás los **ficheros fuente** de todas las **figuras** (formato SVG), así como todos los **ficheros** con el código de los ejemplos y los ejercicios
 
 **Este material lo puedes usar con cualquier propósito**, sin necesidad de pedir permiso
 
@@ -93,7 +93,7 @@ Estas son las **herramientas** que se han usado para la **preparación del curso
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

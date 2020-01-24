@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/Portada/Portada.png)
 
 # Sesión Laboratorio 6: Práctica 2-3
 
@@ -112,7 +112,7 @@ Este es un ejemplo de la **definición de dos cadenas**: "En un laboratorio de l
 
 Lo **ensamblamos** y nos fijamos en el **segmento de datos**. Vemos que hay información almacenada, pero no la entendemos. Pinchamos en el botón que pone **ASCII** para interpretarla como **caracteres ASCII**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/string-01.png)
 
 La **ventana** que muestra el segmento de datos **organiza la información por palabras** (4 bytes), por eso vemos la cadena de esa forma tan extraña
 
@@ -122,21 +122,21 @@ Estas cadenas están definidas en **tiempo de compilación**. Es decir, que cuan
 
 Las cadenas son **secuencias de bytes**, que se almacenan consecutivamente. Los 8 primeros bytes de la cadena definida en el apartado anterior está almacenada en memoria así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/string-02.png)
 
 Cuando lo vemos como **palabras** es cuando el orden nos parece extraño, ya que se utiliza la organización little-endian. Pero esto no es un problema ya que... ¡Las cadenas siempre las trataremos como bytes independientes!
 
 Si **volcamos** el segmento de dato en formato **ASCII TEXT**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/string-03.png)
 
 veremos la memoria volcada como **palabras**. Nos fijamos en que ambas cadenas acaban en el **carácter \0**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/string-04.png)
 
 Si lo **exportamos a Binario** y lo vemos con las aplicaciones adecuadas (por ejemplo GHEX o hd en el terminal), como los **datos** se tratan como **bytes** podremos leer los cadenas tal cual están guardadas en memoria
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/string-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/string-05.png)
 
 ## Imprimiendo cadenas: Servicio PrintString
 
@@ -177,9 +177,9 @@ cad2:	.string " de cuyo numero no quiero acordarme"
 
 Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos la cadena "En un lab de la URJC"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L06/string-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/blob/master/wiki/L06/string-06.png)
 
-**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
+**¡¡Ahora ya entendemos totalmente el [ejemplo "Hola Mundo"](https://github.com/velow/2019-20-LAB-AO/wiki/L1:-Practica-1#probando-el-hola-mundo) que simulamos en la sesión 1!!**. El círculo se ha cerrado, mi joven Padawan... (Recuerda que .asciiz es un alias de .string)
 
 ## Leyendo cadenas introducidas por el usuario
 
@@ -210,13 +210,13 @@ cad2:   .string "Nombre?: "
 ```
 Vamos a echar un vistazo a **cómo queda** organizado el **segmento de datos**. Ensamblamos el programa
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/space-01.png)
 
 En los **primeros 18 bytes** encontramos que no hay nada: Es el **espacio reservado** para almacenar la cadena que pediremos al usuario. A continuación comienza la cadena que hemos definido en **tiempo de compilación**. Las cadenas son bytes, por lo que pueden comenzar en **cualquier dirección** (no tienen que comenzar en direcciones alineadas)
 
 En esta **figura** se ha representado la memoria **byte** a **byte**, para ver cómo están los datos en el **segmento de datos**: Los primeros 18 bytes están a cero. A partir de la dirección **0x10010012** empieza la cadena **"Nombre?: \0"**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/space-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/space-02.png)
 
 ### Servicio ReadString
 
@@ -277,15 +277,15 @@ cad2:   .string "Nombre?: "
 
 Lo **ensamblamos** y lo **probamos**. Al ejecutarlo nos pide que **introduzcamos el nombre**. Fíjate que nos dice que la **cantidad máxima de caracteres** a introducir es **17**. Nosotros hemos reservado 18, y se lo hemos pasado como argumento en a1. Hay que tener en cuenta que el **carácter de fin de cadana**: '\0' **FORMA PARTE DE LA CADENA**. Y hay que incluirlo. Por tanto, la cadena sólo puede tener como máximo 17 caracteres y el '\0' (Total: 18 bytes)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/read-string-01.png)
 
 Introducimos el nombre del usuario y **pinchamos en OK** (o si lo hemos hecho desde la consola pulsamos Enter). En el **segmento de datos** veremos que aparece el nombre introducido. Observamos también que se ha **añadido el carácter '\n'** (y por supuesto termina con un '\0')
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/read-string-02.png)
 
 En esta **animación** se muestra el **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-string-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/read-string-03.gif)
 
 
 ## Errores de alineamiento de palabras
@@ -322,12 +322,12 @@ v1:     .space 4
 
 Lo **ensamblamos**. Al **ejecutarlo** observamos que se produce un **error**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/error-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/error-01.png)
 
 El **mensaje de error** tiene esta pinta.  ¿Qué ha pasado?
 
 ```
-Error in /home/obijuan/develop/myTeachingURJC/2019-20-LAB-AO/wiki/L06/download/align-error-1.s line 19: 
+Error in /home/obijuan/develop/velow/2019-20-LAB-AO/wiki/L06/download/align-error-1.s line 19: 
 Runtime exception at 0x00400008: Load address not aligned to word boundary 0x10010005
 ```
 
@@ -453,7 +453,7 @@ cad1:	.string "Hola"
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos cómo en la consola se imprime una "H", que es nuestro primer carácter
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/read-byet-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/read-byet-1.png)
 
 ### Escritura de bytes: Instrucción sb
 
@@ -498,7 +498,7 @@ cad1:	.string "Hola\n"
 
 Lo **ensamblamos** y lo **probamos**. En la consola vemos que efectivamente, la primera "H" se ha cambiado por una "B", por lo que aparecen los mensajes "Hola" y "Bola". También lo podemos ver en el **segmento de datos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/store-byte-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/store-byte-1.png)
 
 ### Directiva .byte
 
@@ -517,7 +517,7 @@ Podemos **almacenar bytes** aislados en la memoria usando la **directiva .byte**
 
 Lo **ensamblamos** y miramos el segmento de datos. Vemos que los 3 bytes están ahí almacenados, dentro de la primera palabra
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/directiva-byte.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/directiva-byte.png)
 
 ## Trabajando con medias palabras
 
@@ -541,7 +541,7 @@ Para **definir variables** de tipo **media-palabra** usamos la directiva **.half
 
 Lo **ensamblamos** y miramos el **segmento de datos**. Ahí están nuestras **medias palabras**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/halt-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/halt-1.png)
 
 ### Lectura de medias palabras: Instrucción lh
 
@@ -585,7 +585,7 @@ datos:
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos que efectivamente, los 16-bits de menor peso de los registros t1,t2 y t3 contienen los valores de las medias palabras que se habían almaceando en memoria: 0xCAFE, 0xBACA y 0xCACA
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/halt-load-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/halt-load-1.png)
 
 ### Escritura de medias palabras: Instrucción sh
 
@@ -622,7 +622,7 @@ v1:	.half 0
 ```
 Lo **ensamblamos** y **ejecutamos**. Vemos que se ha transferido la media palabra a memoria
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/half-store-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/half-store-1.png)
 
 ## Accediendo a los Displays y al teclado
 
@@ -630,7 +630,7 @@ Los **periféricos** que tenemos disponibles en la **herramienta Tools/Digital L
 
 En esta figura se muestra el **esquema general**. Hay **3 puertos de salida**, y uno de **entrada**. Todos son de **tipo byte**, accessibles en las direcciones indicadas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/perif-01.png)
 
 ### Acceso a los dos displays
 
@@ -679,7 +679,7 @@ Este es un **ejemplo** en el que se muestra el **número 73** en los displays. E
 
 Se **accede** a ambos displays usando la **dirección base** 0xFFFF0010, y definiendo los **desplazamientos** DISP_R y DISP_L. **Ensamblamos** le programa y lo **ejecutamos**. Este es el resultado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/perif-02.png)
 
 ### Lectura del teclado
 
@@ -729,7 +729,7 @@ bucle:
 
 Para **probarlo** lo **ensamblamos**, y **bajamos la velocidad** (Si está a su máxima velocidad el teclado NO funcionará). Le damos al **play** y nos fijamos en el **registro t2**. Cuando no hay ninguna tecla apretada, su valor es **0**. Cuando hay una tecla pulsada (la tecla está en verde) veremos su código
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/perif-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/perif-03.gif)
 
 Como sólo se está seleccionando la **primera fila**, si se aprieta cualquier tecla que NO esté en esta fila el código leido será 0
 
@@ -818,7 +818,7 @@ Y sobre todo. **Practica**. **Practica**. **Practica***
 
 En esta **animación** se muestra un ejemplo de funcionamiento del programa pedido
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-01.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-01.gif)
 
 ### Ejercicio 4
 
@@ -826,7 +826,7 @@ En esta **animación** se muestra un ejemplo de funcionamiento del programa pedi
 
 En esta animación se muestra un ejemplo:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-02.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L06/Ejercicios-02.gif)
 
 **Reserva en memoria 1024 bytes** para el almacenamiento de esta cadena, definida en **tiempo de ejecución**
 
@@ -901,7 +901,7 @@ Para probarlo, bien **bajar la velocidad de ejecución** o bien colocar un **bre
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

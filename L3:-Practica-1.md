@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/Portada/Portada.png)
 
 # Sesión Laboratorio 3: Práctica 1-3
 
@@ -97,7 +97,7 @@ addi x5, x0, 30   #-- x5 = 30
 ```
 Esta operación de cargar datos en un registro es **MUY HABITUAL**. Por eso se ha creado una **pseudoinstrucción** para ello: **li** (load inmediate). Tiene el siguiente formato:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/li-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/li-01.png)
 
 El **ejemplo** de la asignación anterior se haría así:
 
@@ -124,7 +124,7 @@ Introducimos el siguiente programa en el **simulador**. Simplemente se asigna el
 
 Lo **ensamblamos** y nos fijamos en la **primera instrucción**. En la derecha se muestra la instrucción tal cual la hemos introducido en el editor: li x5, 30. A su **izquierda** tenemos la **instrucción real**: la que ha generado el ensamblador a partir de la pseudoinstrucción
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-01.png)
 
 La instrucción que se convierte a código máquina son las que se encuentran en la **columna Basic**: son las instrucciones reales que el RISC-V entiende
 
@@ -139,7 +139,7 @@ add x10, x0, x5
 ```
 Esta operación es tan **frecuente**, que se ha creado la **pseudoinstrucción mv** con ese mismo fin. Tiene este **formato**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/mv-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/mv-01.png)
 
 La operación anterior se realiza así:
 
@@ -165,7 +165,7 @@ Este programa es la continuación del anterior. Se carga el valor 30 en el regis
 	ecall
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/pseudo-02.png)
 
 A partir de ahora, para mover contenido entre los registros, usaremos sempre la **pseudoinstrucción mv**
 
@@ -185,7 +185,7 @@ En el caso 2, en vez de implementar las **instrucciones particulares**, lo incre
 
 Los programas, además del código, tienen **datos**. Se almacenan en una región de la memoria que se llama **segmento de datos** (data) que comienza a partir de la dirección **0x1001000**, justo después del segmento de código. El **mapa de memoria** es así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/segmento-datos-01.png)
 
 Fíjate que los datos se almacenan de forma **separa al código**, en zonas diferentes de la memoria. El espacio asignado para el código es de aproximadamente 252MB
 
@@ -212,7 +212,7 @@ En este **programa de ejemplo** se inicializa la **primera posición** del **seg
 
 Este programa **NO** tiene código, por lo que **NO** se generará ningún código máquina. Pero **SI** tiene datos, que deberán estar en el segmento de datos. Cargamos el programa en el **simulador** y le damos a **ensamblar**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/data-01.png)
 
 En la ventana con la información del **segmento de código** vemos que efectivamente **NO hay nada**. Está vacio. Nos fijamos en la ventana que está debajo: es la **ventana del segmento de datos**. La identificamos porque tiene el título **Data segment**
 
@@ -232,15 +232,15 @@ Para introducir **más palabras** se pueden añadir en la misma directiva .word 
 
 Lo **ensamblamos** y nos fijamos en la ventana del **segmento de datos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/data-02.png)
 
 Vemos que las palabras introducidas están **situadas una a continuación de otra**. Como son palabras, están en direcciones de **memoria alinedas**: siempre comienzan en **direcciones múltiplo de 4**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/data-03.png)
 
 En realidad la memoria se direcciona mediante **bytes**. ¿Qué hay almacenado en las direcciones que NO están alineadas? Se usa el mismo criterio que ya conocemos para el almacenamiento del código máquina: **Little Endian**: los bytes de menor peso siempre en la dirección menor (la alineada). Así, las **dos primeras palabras** del segmento de datos del ejemplo anterior están almacenadas de la siguiente forma:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/data-04.png)
 
 ### Usando etiquetas con los datos
 
@@ -267,7 +267,7 @@ e:	.word 5
 
 Activando la **tabla de símbolos**, comprobamos qué direcciones le corresponde a cada una
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/data-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/data-05.png)
 
 Dependiendo del segmento en el que se encuentren las etiquetas, el **ensamblador** les **asigna una dirección u otra**. En este programa tenemos definidas dos etiquetas, una al comienzo del **segmento de datos** y otra al comienzo del **segmento de código**
 
@@ -291,7 +291,7 @@ codigo:
 
 Al ensamblar el programa vemos en la **tabla de símbolo**s que efectivamente la **etiqueta datos** contiene la dirección del **segmento de datos** y la **etiqueta código** la del **segmento de código**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/segmentos.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/segmentos.png)
 
 ### Volcado del segmento de datos a fichero
 
@@ -299,15 +299,15 @@ El segmento de datos también se puede volcar en un fichero, de la firma forma e
 
 Usando el ejemplo anterior vamos a **generar dos ficheros**, uno en formato **hexadecimal**, y otro en **binario**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/dump-01.png)
 
 Si editamos el **fichero hexadecimal**, nos aparecerán las dos primeras palabras: **cafebaca** y **faceb00c**, y el resto todo ceros. Por defecto todas las palabras del segmento de datos están a **0**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/dump-02.png)
 
 Si observamos el fichero **binario**, desde el terminal con la utilidad **hd**, veremos la información **byte** a **byte**. El programa hd muestra sólo unos pocos bytes a 0, colocando un asterisco (*) para indicar que el resto son ceros
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/dump-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/dump-03.png)
 
 ## Instrucciones de acceso a memoria: load y store
 
@@ -328,7 +328,7 @@ La **dirección a la que se accede** tiene que estar **situada en un registro**,
 
 Tanto para **leer** datos de memoria (*load*) como para **escribirlos** (*store*) necesitamos tener en **un registro** la **dirección de memoria** a la que queremos acceder. Por ello, la primera acción será siempre **cargar** esta **dirección** en un registro. Esto lo hacemos con la **pseudo-instrucción la** (load address)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/la-03.png)
 
 En este **programa de ejemplo** hay un **dato** situado en la memoria, en la dirección definida por la etiqueta *dato*. Esta dirección se carga en el **registro x5** y se termina
 
@@ -356,7 +356,7 @@ dato:	.word 0xCAFEBACA
 
 Al **ensamblarlo** y **ejecutarlo** obtenemos lo siguiente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/la-01.png)
 
 Efectivamente en el **registro x5** tenemos la dirección de la memoria donde se encuentra el dato: **0x10010000**, que es además la dirección de comienzo del segmento de datos
 
@@ -364,7 +364,7 @@ Efectivamente en el **registro x5** tenemos la dirección de la memoria donde se
 
 Vamos a fijarnos con más detenimiento en el programa anterior. Vemos que la **pseudo-instrucción la** se ha traducido a **¡dos instrucciones básicas del RISC-V!**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/la-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/la-02.png)
 
 Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, en realidad hay **4 instrucciones en código máquina**. Y nuestro programa por tanto ocupa 16 bytes (el código)
 
@@ -372,7 +372,7 @@ Así, si bien en el programa fuente tenemos **3 instrucciones en ensamblador**, 
 
 Con esta intrucción **leemos** una palabra de la **memoria** y se almacena en el registro destino indicado. El **formato** es el siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/lw-03.png)
 
 Se accede a la dirección de memoria indicada en el **registro fuente** (RS) a la que se le suma un **número con signo**, denominado **desplazamiento** (offset)
 
@@ -419,11 +419,11 @@ var1:	.word 0xCAFEBACA
 
 Lo **ensamblamos**. Nos fijamos en los **valores iniciales** de los registros **x5** y **x6**: ambos están a **0**. También vemos que la variable **var1 está en memoria** y tiene el valor **0xCAFEBACA**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/lw-01.png)
 
 Ahora **ejecutamos** el programa, bien a paso a paso o bien del tirón (porque no hay bucle infinito). Y nos volvemos a fijar en los registros x5 y x6
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/lw-02.png)
 
 Efectivamente en el **registro x6** tenemos el valor de la **variable var1**: 0xCAFEBACA. Y el registro x5 tiene su dirección. **¡Ya hemos leido nuestra primera variable!** :smiley:
 
@@ -458,7 +458,7 @@ b:      .word 30
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos que en el registro x12 tenemos la suma: **50**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/lw-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/lw-04.png)
 
 **RESPONDE A ESTAS PREGUNTAS**:
 
@@ -510,7 +510,7 @@ b:      .word 30
 
 Con la instrucción *sw* **almacenamos** un **registro** en la dirección de **memoria** indicada. El **formato** es el siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/sw-01.png)
 
 Se accede a la dirección de memoria indicada en el **registro fuente** (RS2) al que se le suma el desplazamiento (offset)
 
@@ -568,11 +568,11 @@ suma:   .word 0
 
 Lo **ensamblamos**. Inicialmente vemos que el registro **X12** está a 0, y que en la memoria están las variables *a* y *b* con los valores de 20 y 30 respectivamente. La variable *suma* está también a 0
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/sw-02.png)
 
 Ahora lo **ejecutamos** (bien paso a paso o del tirón). Comprobamos que el **resultado de la suma** que se ha calculado en el **registro x12** se ha depositado en la variable *suma* en memoria
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/sw-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/sw-03.png)
 
 ¡Ya sabemos cómo hacer cálculos con variables! :smiley:
 
@@ -616,45 +616,45 @@ bucle:
 
 Lo **ensamblamos**. Nos fijamos que inicialmente en el **segmento de datos** está todo a **0**, así como los registros **x5** y **x6**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/fill-01.png)
 
 Situamos un **punto de ruptura** en la última instrucción (b bucle) y lo **ejecutamos**. Pasamos a **vista hexadecimal**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/fill-02.png)
 
 El registro **x5** contiene la dirección **0x10010004**, porque se ha incrementado en **4 unidades**. En la dirección 0x10010000 se ha escrito un 0 (igual a lo que había inicialmente). El contador (x6) contiene el **valor 1**
 
 Pasamos otra vez a la vista decimal, para ver mejor los valores. Al **ejecutarlo** las siguientes veces veremos cómo van apareciendo los números 1,2,3... en las sucesivas palabras del segmento de datos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/fill-03.png)
 
 En esta **animación** lo vemos en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/fill-04.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/fill-04.gif)
 
 ## Usando el monitor de memoria
 
 El **monitor de memoria** es una herramienta que se encuentra en el menú **Tools/Memory Reference visualization**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/monitor-01.png)
 
 Nos permite ver los **accesos** que se realizan a la **memoria** (lecturas y escrituras). Es muy útil para comprobar si estamos accediendo bien a la memoria, o si hay regiones de la memoria a las que no se accede. Al arrancarlo aparece esta **pantalla**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/monitor-02.png)
 
 Lo **probamos** con el programa anterior del rellenado de la memoria: ensamblamos y situamos el breakpoint en la última instrucción. Pinchamos en el botón connect to Program del monitor
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/monitor-03.png)
 
 Ahora le damos a **ejecutar**, varias veces. Veremos cómo se van poniendo **azules** los cuadrados del monitor. El de la **esquina superior izquierda** se corresponde con la **primera palabra** del segmento de datos (dirección 0x10010000)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/monitor-04.png)
 
 Cuando hemos **terminado** pinchamos en el botón de **Close**
 
 En esta **animación** se muestra en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/monitor-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/monitor-05.gif)
 
 ## Actividades NO guiadas
 
@@ -797,13 +797,13 @@ En un sistema con RISC-V que está funcionando en la estación espacial internac
 
 Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 del segmento de datos. Al ejecutar el programa, se debe generar el siguiente patrón en el **Monitor de memoria**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-10.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-10.png)
 
 ### Ejercicio 11
 
 **Escribe** un programa que genere este patrón de acceso a memoria en el visualizar de memoria :smiley:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-11.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L03/Ejercicio-11.png)
 
 
 # Autores
@@ -811,7 +811,7 @@ Las direcciones a comprobar son  4, correspondientes a las palabras 1, 4,5 y 8 d
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

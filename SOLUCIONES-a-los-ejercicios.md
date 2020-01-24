@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada.png)
 
 # Práctica 1: Soluciones a los ejercicios
 
@@ -46,7 +46,7 @@
 
 ### Sesión 1
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1)
+Solución a los ejercicios de la [Sesión de laboratorio 1-1](https://github.com/velow/2019-20-LAB-AO/wiki/L1:-Practica-1)
 
 #### Ejercicio 1
  
@@ -94,7 +94,7 @@ La instrucción para hacer una asignación a un registro es **addi**, usando com
 
 En ambos casos comprobamos que el programa funciona correctamente **simulándolo** y viendo el **valor de sus registros** en la parte derecha:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-01-1.png)
 
 #### Ejercicio 2
 
@@ -120,7 +120,7 @@ bucle:
 
 Lo simulamos para comprobar que funciona correctamente. Nos fijamos en el registro x5: Efectivamente sólo toma los valores pares
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-02-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-02-1.gif)
 
 
 #### Ejercicio 3
@@ -157,7 +157,7 @@ bucle:
 
 Al **simularlo** comprobamos que efectivamente está funcionando correctamente. El registro x3 se incrementa de uno en uno, empezando en 0. El x4 de 3 en 3, también empezando desde cero. Y el x5 de 5 en 5, comenzando por 0
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-03-1.gif)
 
 #### Ejercicio 4
 
@@ -184,13 +184,13 @@ Las dos acciones que nos piden, inicializar y restar 1, las realizamos con la op
 ```
 Para entender mejor el valor de x6 al restar 1, activamos la opción de ver los registros en **hexadecimal** y observamos que vale 0xFFFFFFFF (todos los bits a 1).  Este es el valor de -1 en complemento a dos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-04.png)
 
 #### Ejercicio 5
 
 Se trata de una **cuenta atrás**. El registro x3 comienza en **10**, se va decrementando hasta llegar a **0**, y termina
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-05.gif)
 
 #### Ejercicio 6
 
@@ -210,7 +210,7 @@ El objetivo de este ejercicio es familiarizarnos con los **mensajes de error** d
 
 Al introducir el programa en el simulador y **ensamblarlo**, obtenemos este **error**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-1.png)
 
 Es debido a una **errata** en los **comentarios**. En vez del símbolo **#**, se ha introducido **;**. La línea correcta sería esta:
 
@@ -219,33 +219,33 @@ beq x17,x0,fin  #-- Comprueba terminacion
 ```
 Lo mismo ha ocurrido en el otro **comentario**. En los ensambladores de otros microprocesadores, el símbolo ; se utiliza para introducir comentarios, pero en el RISC-V se usa #
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-2.png)
 
 El siguiente error es una **errata** al escribir la instrucción **addi**. La última i se ha duplicado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-3.png)
 
 En la línea 8 hay otra errata. La **x** del registro **x7** se ha duplicado
 
-https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-4.png
+https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-4.png
 
 El último error es por la utilización de una **etiqueta NO definida**: hola. Debería ser a
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-5.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-5.png)
 
 Ahora lo podemos **simular** y comprobar qué es lo que hace: calcula los **múltiplos de 8**, en el registro **x7**. Saca 10 múltiplos, por lo que en realidad es **la tabla de multiplicar del 8**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-1/ej-07-6.gif)
 
 ### Sesión 2
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
+Solución a los ejercicios de la [Sesión de laboratorio 1-2](https://github.com/velow/2019-20-LAB-AO/wiki/L2:-Practica-1#actividades-no-guiadas)
 
 #### Ejercicio 1
 
 1. Tiene **5 instrucciones** en código máquina. Para comprobarlo hay que **ensamblar** el programa y contar el número de filas de la columna que pone **Code**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-01-1.png)
 
 2. El programa tiene **5 instrucciones**. Cada instrucción ocupa **4 bytes**. Por tanto, su tamaño es de 5 * 4 = **20 bytes** 
 
@@ -458,7 +458,7 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 4. El valor de la posición de memoria **0x00400015** es **03**. Lo comprobamos muy fácilmente buscando la palabra alineada inferior (Dirección 0x00400014) y aplicando el criterio Little endian sacamos el valor
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-05-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-05-1.png)
 
 5. El programa tiene **13 instrucciones**. Cada instrucción es de **4 bytes**. Por tanto ocupa 13 * 4 = **52 bytes**
 
@@ -466,7 +466,7 @@ Si asignamos las variables a los registros de esta forma:  x10 = f, x5=a, x6=b, 
 
 1. Obtener el **código máquina** de las instrucciones es muy sencillo usando directamente el **ensamblador**. Las copiamos al RARs, las **ensamblamos** y obtenemos el código máquina:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-1.png)
 
 Estas son las **dos instrucciones** en código máquina
 
@@ -480,7 +480,7 @@ que esos bits codifican el valor inmediato de la instrucción addi
 
 Si eso es cierto, el código máquina de la instruccio **addi x0,x0,0xBB** seria **0x0BB00013**. Vamos a comprobarlo con el simulador:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-06-2.png)
 
 ¡Exacto! ¡es esa misma! :smile: 
 
@@ -528,7 +528,7 @@ se ejecutará será la que esté en esa dirección... que es:  **addi x8, x8, 9*
 
 Podemos ver rápidamente qué instrucción está en cada dirección **ensamblando** el programa y viendo la **instrucción** de la **dirección 0x0040000C**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-08-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-2/ej-08-1.png)
 
 #### Ejercicio 9
 
@@ -594,7 +594,7 @@ El valor calculado es **-5**, que es correcto
 
 ### Sesión 3
 
-Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L3:-Practica-1)
+Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com/velow/2019-20-LAB-AO/wiki/L3:-Practica-1)
 
 #### Ejercicio 1
 
@@ -635,7 +635,7 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com
 	ecall
 ```	
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-01-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-01-1.png)
 
 2. El programa contiene **10 instrucciones** en total
 
@@ -662,7 +662,7 @@ Solución a los ejercicios de la [Sesión de laboratorio 1-3](https://github.com
 
 En este **pantallazo** se marcan **todas las palabras** definidas en el segmento de datos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-1.png)
 
 2. Puesto que hay **7 palabras**, y cada palabra ocupa **4 bytes**, en segmento de datos ocupa un **total** de 7 * 4 = **28 bytes**
 
@@ -670,7 +670,7 @@ En este **pantallazo** se marcan **todas las palabras** definidas en el segmento
 
 4. Las **direcciones** de las etiquetas las obtenemos directamente de la **tabla de símbolos** del simulador:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-2.png)
 
 Por tanto la **solución** es esta:
 
@@ -684,7 +684,7 @@ Por tanto la **solución** es esta:
 
 5. **Ensamblamos** el programa y miramos en la ventana del **segmento de datos**, en la dirección **0x10010014**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-02-3.png)
 
 El **valor almacenado** es **20** (en decimal) ó **0x14** en hexadecimal
 
@@ -749,7 +749,7 @@ v4:	.word 0x00FABADA
 
 1. **Ensamblamos** el programa y comprobamos que efectivamente las primeras **4 palabras** tienen los valores que nos han indicado:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-1.png)
 
 2. **Exportamos** el segmento de datos a un fichero hexadecimal de texto. Las **cuatro primeras** posiciones contienen:
 
@@ -803,7 +803,7 @@ d:	.word 0
 
 2. **Ensamblamos** y abrimos la **tabla de símbolos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-03-2.png)
 
 Las **direcciones** son:
 
@@ -816,7 +816,7 @@ Las **direcciones** son:
 
 3. **Ensamblamos** el programa. Hay **10 instrucciones** en código máquina:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-04-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-04-1.png)
 
 Por tanto el **programa ocupa** 10 * 4 = **40 bytes**
 
@@ -860,7 +860,7 @@ d:	.word 4
 
 **Ensamblamos** y **ejecutamos** el programa. Podemos ver los valores de las variables en memoria y cómo se han cargado en los respectivos registros
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-05-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-05-1.png)
 
 2. El programa tiene **14 instrucciones**. Por tanto **ocupa**: 14 * 4 = **56 bytes**
 
@@ -899,7 +899,7 @@ d:	.word 4
 ```
 Lo **ensamblamos** y lo **ejecutamos**. Comprobamos que funciona correctamente, cargando en los registros x10-x13 los valores iniciales de las varaibles
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-06-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-06-1.png)
 
 2. Este programa hace lo mismo que el del ejercicio 5, pero sólo tiene **8 instrucciones**, por lo que ocupa: 8 * 4 = **32 bytes**. 
 
@@ -955,13 +955,13 @@ f:	.word 0
 
 2. Lo **ensamblamos** y lo **ejecutamos**. El valor obtenido en **f** es correcto: **25**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-1.png)
 
 3. El programa tiene **13 instrucciones**, por lo que **ocupa** 13 * 4 = **52 ybtes**
 
 4. En el pantallazo anterior se puede ver. Es la variable que se encuentra en la **quinta posición**. Su dirección es la **0x10010010**. También lo podemos ver mostrando la tabla de símbolos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-07-2.png)
 
 #### Ejercicio 8
 
@@ -1011,11 +1011,11 @@ bucle:
 
 En esta **animación** se muestra la simulación del programa, y cómo está funcionando correctamente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-1.gif)
 
 2. Al ejecutarlo **sin breakpoint**, al cabo de un tiempo vemos que le programa se para y aparece un **error** en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-08-2.png)
 
 Si miramos en la parte de la derecha, el **error** dice:
 
@@ -1029,7 +1029,7 @@ Estamos usando un **bucle infinito**, por lo que se va rellenando el segmento de
 
 Se puede **probar** bien poniendo un breakpoint y ejecutando manualmente, o bien bajando la velocidad y que se ejecute sin breakpoint. Se comprueba que efectivamente se está accediendo secuencialmente a la memoria. En esta **animación** se muestra en acción
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-09-1.gif)
 
 #### Ejercicio 10
 
@@ -1070,7 +1070,7 @@ memoria:
 
 Comprobamos que al ejecutarlo efectivamente se obtiene el **patrón pedido**, y también vemos que en las posiciones indicadas se ha escrito el valor **0xAA5555AA**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-10-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-10-1.png)
 
 #### Ejercicio 11
 
@@ -1118,14 +1118,14 @@ memoria:
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos que el patrón que aparece es el pedido. También podemos ver los valores almacenados en el segmento de datos (en las 9 posiciones)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-11-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Sesion-3/Ej-11-1.png)
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

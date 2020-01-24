@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/Portada/Portada.png)
 
 # Ejercicio: Simulacro de examen 1
 
@@ -23,7 +23,7 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/2019-11-Enunciado.pdf)
+* Aquí está disponible el [Enunciado en PDF](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/2019-11-Enunciado.pdf)
 
 ## Solución comentada
 
@@ -33,7 +33,7 @@ Antes de empezar a escribir código, hay que pensar sobre el problema, y entende
 
 Haciendo un primer análisis, vemos que hay **dos niveles** de llamadas a subrutina. El programa principal llama a la función *procesar()*, y ésta a su vez a las funciones *copiar()* y *upper()*, en ese orden. En este **diagrama** lo vemos representado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/niveles-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-11-26-Simulacro/niveles-01.png)
 
 Las funciones copiar() y upper() son funciones hoja. Por tanto, NO es necesario almacenar la dirección de retorno al nivel superior, ya que se encuentra guardada en el registro ra. En principio no necesitamos crear la pila en ellas, salvo que en su implementación la necesitásemos para algo
 
@@ -719,7 +719,7 @@ fin:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

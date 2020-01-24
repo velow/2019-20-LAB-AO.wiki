@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Portada/Portada.png)
 
 # Sesión Laboratorio 7: Práctica 3-1
 
@@ -129,11 +129,11 @@ Observamos que hay **dos instrucciones** que dan los valores **0x0000** y **0xFF
 
 De esta forma, al **ejecutar el programa**, observamos que los valores de **t0** y **t1** son los que se han establecido al comienzo: **0xCAFE** y **0xBACA**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.png)
 
 En esta **animación** de la **ejecución paso a paso** del programa se ve más claramente **el salto** que hace el microprocesador
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-01.gif)
 
 ### Instrucción b
 
@@ -144,11 +144,11 @@ jal x0, 0x08
 ```
 Si activamos la **tabla de símbolos** en el ejemplo anterior, comprobamos que la etiqueta **salta** contiene la dirección **0x00400020**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-02.png)
 
 El **funcionamiento** de la **instrucción b** se muestra en este dibujo, donde se ha representado el **mapa de memoria** correspondiente al programa anterior (ejemplo 1)
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-03.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-03.png)
 
 El microprocesador ejecuta las instrucciones desde arriba hasta abajo, comenzando en la dirección **0x00400000**. Al llegar a la dirección **0x00400010** ejecuta el **salto**, por lo que continúa con la ejecución de la instrucción que está en la dirección **0x00400020** (que se corresponde con la etiqueta salta)
 
@@ -192,11 +192,11 @@ bucle:
 
 En esta **animación** se muestra el programa en funcionamiento. El micro ejecuta las instrucciones, una detrás de otra. Al llegar a la última **retrocede 2 instrucciones**, y continua ejecutando
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-04.gif)
 
 En la **tabla de simbolos podemos** ver la dirección asignada a la **etiqueta bucle**: 0x00400008
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-05.png)
 
 Si observamos la **instrucción de salto** que se ha generado, es:
 
@@ -206,13 +206,13 @@ jal x0, 0xfffffffc
 
 El offset se interpreta como un **número con signo**. Como el salto es **hacia atrás**, esto se interpreta como **negativo** (la dirección de memoria se decrementa). El salto es ahora **2 instrucciones** hacia atrás
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-06.png)
 
 Como el offset se especifica en **medias palabras**, se está realizando un **salto de 4 medias palabras hacia atrás**. Es decir, el **offset es de -4**. Que puesto en complemento a dos de 32 bits es el número **0xFFFFFFFC**
 
 Los **offsets** de las instrucciones de salto los podemos convertir fácilmente de hexadecimal a decimal con signo con la opción **hexadecimal Values** 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/b-atras-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/b-atras-1.png)
 
 ### Salto con offset 0: Bucle infinito de una instrucción
 
@@ -231,7 +231,7 @@ inf:	b inf
 
 El programa sólo tiene **una instrucción**, que se sitúa al comienzo del **segmento de código**. Por tanto, la **etiqueta inf** tiene ese mismo valor: **0x00400000**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L06/branch-07.png)
 
 La instrucción de salto generada tiene **offset 0**:
 
@@ -326,11 +326,11 @@ Cuando **t0** y **t1** son **iguales**, el micro **ejecuta** las instrucciones q
 
 Al **ejecutarlo** vemos que en la consola aparece la cadena **IGUALES**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-01.png) 
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/beq-01.png) 
 
 En esta **animación** se muestra el funcionamiento. Primero se asigna el mismo valor a ambos registros, y se comprueba que se obtiene la cadena "IGUALES". Luego se vuelve a ejecutar pero colocando valores diferentes: ahora aparece la cadena "DIFERENTES"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/beq-02.gif)
 
 ### Comprobando si dos registros son diferentes
 
@@ -476,7 +476,7 @@ while (t0 < MAX):
 
 Al **ejecutar** el programa, vemos los números del 1 al 10 impresos en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/bucle-01.png)
 
 ### Contando los caracteres de una cadena
 
@@ -541,7 +541,7 @@ fin_bucle:
 
 Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la cadena usada de ejemplo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/bucle-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/bucle-02.png)
 
 ## Actividades NO guiadas
 
@@ -551,7 +551,7 @@ Al ejecutar el programa obtenemos **16**, que es efectivamente la longitud de la
 
 **Escribe un programa** que pida al usuario **dos números enteros** e imprima el mensaje "IGUALES" si son iguales y "DIFERENTES" si son distintos. Utiliza la **instrucción beq** para hacer la comparación. En esta animación se muestra cómo debe funcionar:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej01-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej01-1.gif)
 
 ### Ejercicio 2
 
@@ -600,13 +600,13 @@ ERROR: Opcion invalida
 
 En esta **animación** se muestra el **programa en funcionamiento**. En este ejemplo se solicita **tres veces** la opción 1, por lo que el contador se incrementará hasta 3, luego se introduce una **opción incorrecta**, y por último se **termina**, con la opción 2
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej03-1.gif)
 
 ### Ejercicio 4
 
 **Escribe** un programa que pida al usuario que introduzca un **número entero** (n), se **impriman** en pantalla los números de **1** hasta **n**, separados por una el carácter ','y termine. En esta **animación** se muestra un **ejemplo** de funcionamiento del programa. Se ejecuta dos veces. En la primera se introduce **n=5**, y e la segunda **n=10**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej04-1.gif)
 
 ### Ejercicio 5
 
@@ -614,7 +614,7 @@ En esta **animación** se muestra el **programa en funcionamiento**. En este eje
 
 En esta **animación** se muestra el programa en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej05-1.gif)
 
 ### Ejercicio 6
 
@@ -622,7 +622,7 @@ En esta **animación** se muestra el programa en funcionamiento:
 
 En esta **animación** lo puedes ver en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej06-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej06-1.gif)
 
 ### Ejercicio 7
 
@@ -630,7 +630,7 @@ En esta **animación** lo puedes ver en funcionamiento
 
 En esta **animación** se muestra un ejemplo de funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej07-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej07-1.gif)
 
 ### Ejercicio 8
 
@@ -638,7 +638,7 @@ En esta **animación** se muestra un ejemplo de funcionamiento
 
 Para un valor de la constante **N = 10**, la **salida** del programa es:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej08-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej08-1.png)
 
 ### Ejercicio 9 
 
@@ -646,14 +646,14 @@ Para un valor de la constante **N = 10**, la **salida** del programa es:
 
 Este es una **aminación** con el **funcionamiento** del programa:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej09-1.gif)
 
 
 ### Ejercicio 10
 
 Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce este **segmento de código**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L07/Ej10-1.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L07/Ej10-1.png)
 
 1. La primera instrucción es un **salto**. ¿A qué dirección se realiza este salto?  
 2. ¿Cuál es, por tanto, la **instrucción** que se ejecuta tras el jal?  
@@ -666,7 +666,7 @@ Alguien ha escrito un programa en el simulador RARs, que al ensamblarlo produce 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

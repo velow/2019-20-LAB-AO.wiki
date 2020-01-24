@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/Portada/Portada.png)
 
 # Sesión Laboratorio 1: Práctica 1-1
 
@@ -41,7 +41,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
         * [Instalación en windows 10](#instalaci%C3%B3n-en-windows-10)
   * [Probando el hola mundo](#probando-el-hola-mundo)
     * [Reto 1: Modificar el texto a imprimir](#reto-1-modificar-el-texto-a-imprimir)
-  * [Ejecutando el programa hola mundo paso a paso](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
+  * [Ejecutando el programa hola mundo paso a paso](https://github.com/velow/2019-20-LAB-AO/wiki/L1:-Practica-1#ejecutando-el-programa-hola-mundo-paso-a-paso)
     * [Reto 2](#reto-2)
   * [Registros](#registros)
     * [El registro x0](#el-registro-x0)
@@ -68,7 +68,7 @@ En esta asignatura vamos a programar los [procesadores RISC-V](https://es.wikipe
 
 Esta es la pinta que tiene un RISC-V, sintetizado en una **FPGA Libre**. Está ejecutando un programa que realiza una **cuenta de 8 bits**, que se muestra por los LEDs. La placa usada es la [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/intro-01.jpg)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/intro-01.jpg)
 
 Los detalles de la implementación del RISC-V en la FPGA no son de esta asignatura, pero si tienes curiosidad e interés, puedes encontrar más información en este repositorio: [RISC-V-FPGA](https://github.com/Obijuan/RISC-V-FPGA) (Proyecto en construcción)
 
@@ -89,11 +89,11 @@ Para visualizar el **escritorio del profesor** ejecutar la aplicación **visor d
 * Pincha en el menu superior: **Actividades**
 * En la **caja de búsqueda** escribe "Visor": En la izquierda verás el icono: Pínchalo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/vnc-01.png)
 
 * Aparece el **visor de escritorio** en blanco:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/vnc-02.png)
 
 Para conectarte haz lo siguiente:
 * Pincha en **Conectar** (en la parte superior)
@@ -104,11 +104,11 @@ Para conectarte haz lo siguiente:
 
 En este GIF animado se resume todo el proceso
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/vnc-03.gif)
 
 **¡Ya ves la pantalla del profesor en tu escritorio!** Mi recomendación es que dejes la ventana del profesor a tu derecha, a **tamaño real** y que uses la parte izquierda para trabajar. El escritorio del profesor es de baja resolución, por estar conectado al proyector. De esta forma verás claramente todos los detalles, y no te perderás nada :-)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/vnc-04.png)
 
 El tener la ventana de profesor en tu escritorio también te permite **tomar pantallazos** en cualquier momento (tecla fn + Impr-Pant), o incluso **grabar vídeos**. ¡Tú decides! :-)
 
@@ -124,11 +124,11 @@ Los programas los ejecutaremos en el [simulador RARS](https://github.com/TheThir
 
 En los laboratorios ya está todo listo para ejecutar el simulador. Pincha en la parte superior en **Actividades**, teclea **rars** y pincha en el icono
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-02.gif)
 
 Nos aparecerá una **pantalla** como la siguiente
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-03.png)
 
 ¡Listos para empezar a trabajar!
 
@@ -136,7 +136,7 @@ Nos aparecerá una **pantalla** como la siguiente
 
 También lo podemos arrancar desde el **terminal de Linux**. Sólo hay que escribir el comando *rars*:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/rars-01.png)
 
 #### Instalando RARs en el ordenador de mi casa
 
@@ -160,7 +160,7 @@ sudo apt-get install default-jdk
 
 * **Dar permisos de ejecución** al fichero rars.jar que hemos descargado antes y haz **doble click**. Aparecerá la ventana principal del simulador
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-04.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-04.gif)
 
 * Otra posibilidad es ejecutarlo desde la **terminal**, mediante este comando:
 
@@ -174,23 +174,23 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 * Haz doble click para ejecutarlo: es el instalador de JAVA.
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/java-win-01.png)
 
 * Pincha en **Instalar**. Comienza la instalación
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/java-win-02.png)
 
 * Al cabo de unos segundos se completará. Pinchamos en **Cerrar**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/java-win-03.png)
 
 * Localiza el archivo descargado con el RARs
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/java-win-04.png)
 
  * Haz doble click para **ejecutarlo**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/java-win-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/java-win-05.png)
 
 ¡Ya lo tienes operativo y listo para funcionar!
 
@@ -198,7 +198,7 @@ Puedes [instalar JAVA desde este enlace](https://www.java.com/es/download/win10.
 
 Arrancamos el simulador. Todavía **NO lo sabemos manejar**, ni sabemos nada del **procesador RISC-V**, pero vamos a **ejecutar nuestro primer programa** para comprobar que todo está funcionando, y **familiarizarnos** un poco con el entorno
 
-* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
+* **Paso 1:** Descargar el fichero en ensamblador con el programa hola mundo: [hola_mundo.asm](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/downloads/hola_mundo.asm) (Pulsar el botón derecho y la opción "Save Link as...")
 
 El **programa** es este:
 
@@ -224,7 +224,7 @@ main:
 
 Usando la opción **File/Open** abrimos el fichero **hola_mundo.asm**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-05.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-05.gif)
 
 * **Paso 3**: Ensamblamos el programa
 
@@ -232,7 +232,7 @@ Esta acción **analiza** el programa en **ensamblador** y genera el **código m�
 
 Para ensamblar pinchamos en la herramienta **Assemble**. Si todo ha ido bien, y el programa no tiene errores de sintáxis, se nos cambia automáticamente a la **pestaña Execute** donde podemos ver el contenido de la **memoria** (aunque ahora no entendemos nada todavía)
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-06.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-06.gif)
 
 Podemos volver a la pestaña donde estaba nuestro **programa original** pinchando en **Edit**. En la consola en la parte inferior nos aparece un **mensaje** indicando que el **ensamblado** se ha realizado **correctamente**:
 
@@ -244,7 +244,7 @@ Assemble: operation completed successfully.
 
 Para ejecutar el programa pinchamos en el botón de **Run** en la parte superior. En la parte inferior nos aparecen **dos mensajes**, uno que lo ha generado **nuestro programa**, y otro del simulador indicando que el **programa se ha terminado de ejecutar**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-07.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-07.gif)
 
 Sí, efectivamente, este programa Hola mundo **saca por pantalla** la cadena: 
 
@@ -258,7 +258,7 @@ Hola mundo en RISC-V!
 
 Normalmente, para probar nuestros programas tendremos que **ejecutarlos varias veces**. Para volver a ejecutarlo **borramos la consola** inferior (opcional) pulsando el **botón Clear**. A continuación pinchamos en el **botón RESET memory and registers**, en la parte superior, y volvemos a **ejecutar el programa** como en el paso anterior
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-08.gif)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/simulador-rars/rars-08.gif)
 
 #### Reto 1: Modificar el texto a imprimir
 
@@ -270,17 +270,17 @@ Una ventaja de usar el **simulador** es que podemos ejecutar las instrucciones *
 
 * Desde el editor (pestaña Edit) pinchamos en el **botón de ensamblar** (igual que antes)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-01.png)
 
 Se resalta en **amarillo** la primera instrucción. Será la primera que se ejecute
 
 * Pinchamos en el **botón "Run one step at a time"**, justo a la derecha del botón de ejecutar que ya conocemos. Se ejecuta la instrucción actual y se resalta en amarillo la siguiente. También vemos en la derecha un **resaltado en verde**: nos indica el registro que se ha modificado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-02.png)
 
 * Seguimos pulsando el botón anterior hasta que el **programa termina**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/rars-paso-paso-03.gif)
 
 #### Reto 2
 
@@ -299,13 +299,13 @@ El **RISC-V** que usamos en las prácticas es de **32-bits**. En su interior tie
 
 Los **registros** se encuentran en la **parte derecha** del simulador. Podemos ver su **número** y su **valor**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-01.png)
 
 #### El registro x0
 
 El **registro x0** es especial. Siempre **vale 0** y NO le podemos asignar otro valor. Lo utilizamos para inicializar otros registros a 0, ó cuando no queremos alterar otros registros al hacer operaciones de suma
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-08.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-08.png)
 
 #### El registro PC: Contador de programa
 
@@ -313,27 +313,27 @@ Además, hay un registro especial llamado **PC**, que se encuentra abajo del tod
 
 Arrancamos la ejecución del "hola mundo", paso a paso. Antes de ejecutar ninguna instrucción, el PC tiene la dirección de la **primera instrucción**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-02.png)
 
 Ejecutamos la instrucción (damos un paso). Ahora el PC tiene la dirección de la siguiente instrucción a ejecutar:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-03.png)
 
 Repetimos el proceso hasta llegar a la **última instrucción**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-04.png)
 
 #### Mostrando los registros en decimal/hexadecimal
 
 Por defecto, los registros los vemos en **hexadecimal**. Pero lo puedes cambiar a decimal desde el menú, en la opción **Settings/Values displayed in hexadecimal**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-05.png)
 
 ### Nuestra primera intrucción: addi
 
 Vamos a estudiar nuestra **primera intrucción** del RISC-V: **addi**. Sirve para asignar a un registro la **suma** de otro registro con una constante. La **sintáxis** de la instrucción es:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-01.png)
 
 El **valor** a sumar puede ser **positivo** o **negativo**
 
@@ -403,27 +403,27 @@ Vamos a escribir nuestro primero programa **desde 0**. Será muy sencillo. Simpl
 
 Para comenzar a escribir un programa **pinchamos** en el icono superior izquierdo: "Create a new file for editing"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-02.png)
 
 Se crea una pestaña nueva con el nombre **riscv1.asm**, que es el nombre que le da el simular por defecto a los nuevos programas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-03.png)
 
 ¡Ya podemos empezar a escribir nuestro primer programa!
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-04.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-04.gif)
 
 Una vez terminado pinchamos en el **icono de grabar**. Si no lo tenemos grabado no podremos ejecutarlo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-06.png)
 
 Ahora lo **ejecutamos paso a paso** y comprobamos que efectivamente al ejecutar la instrucción **addi** el registro x3 cambia su valor a 30 (0x1e en hexadecimal)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/addi-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/addi-05.gif)
 
 ### Un programa contador
 
-El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
+El siguiente programa implementa un **contador de 32 bits** en el **registro x5**. Bájalo de este enlace: [contador.asm](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/downloads/contador.asm) o escríbelo directamente en el simulador
 
 ```asm
 #-- Programa contador
@@ -449,11 +449,11 @@ Este programa **no termina nunca**. La última instrucción hace que se vuelva a
 
 Configuramos el simulador para ver los registros en **decimal**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-06.png)
 
 Si ejecutamos el programa, sin paso a paso, no veremos nada en el registro, porque el programa se ejecuta muy rápido y el simulador no lo refresca. Pero podemos **bajar la velocidad de ejecución** y entonces sí veremos cómo cuenta
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L01/regs-07.gif)
 
 Para terminar pichamos en el icono de STOP. Esto para la simulación
 
@@ -550,7 +550,7 @@ fin:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

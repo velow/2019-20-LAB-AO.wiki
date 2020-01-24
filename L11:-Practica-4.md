@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/Portada/Portada.png)
 
 # Sesión Laboratorio 11: Práctica 4-3
 
@@ -69,7 +69,7 @@ Haz click en la imagen para ver el **vídeo en Youtube**
 
 La **recursividad** nos permite modelar patrones que se **repiten** a **diferentes niveles**. Estos patrones pueden ser **funcionales**, en los que se define cómo funciona algo usando la propia función. Por ejemplo la función factorial: Para calcular el factorial de n, debes multiplicar n por el factorial de n-1
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/munecas-rusas.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/munecas-rusas.png)
 
 También pueden ser **estructurales**: estructuras similares dentro de una estructura, como por ejemplo las muñecas rusas.  O las cadenas de caracteres: dentro de una cadena de caracteres podemos tomar una subcadena, que también será una cadena de caracteres
 
@@ -87,7 +87,7 @@ fact(n) = n * fact(n-1), con n>=2 y fact(1) = 1
 
 ¡Utilizamos la propia **función fact()** para **definir** el comportamiento de la **función fact()**!
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Echer-manos.jpg)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/Echer-manos.jpg)
 
 Estas funciones las implementamos en el RISC-V usando **subrutinas**. Son un caso particular de las **subrutinas encadenadas** que vimos en la sesión anterior, por lo que tendremos que usar la **pila** para guardar las **direcciones de retorno** y los **registros** que se pasan como argumentos
 
@@ -109,7 +109,7 @@ fact2() = 2 * fact1()
 
 La función fact1() devolverá 1, ya que el factorial de 1 es 1. Si representamos los **niveles de profundidad** tenemos lo siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/niveles-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/niveles-01.png)
 
 En todos los niveles excepto el último se **multiplica un número constante** por lo que devuelve la **función de nivel inferior**. En el último caso sólo se devuelve la constante 1
 
@@ -333,7 +333,7 @@ msg2:   .string ": "
 
 Al **ensamblar** y **ejecutar** el programa (hay 4 ficheros en total), en la **consola** veremos lo siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/niveles-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/niveles-02.png)
 
 ## Factorial de 3 con subrutina recursiva
 
@@ -509,11 +509,11 @@ r0:	#-- Direccion de retorno al principal
 
 Cuando se **ejecuta** para **N=3**, el comportamiento es exactamente igual que en el ejemplo anterior. En los niveles 1 y 2 se crea **pila** para almacenar las **direcciones de retorno** a los niveles 0 y 1 respectivamente, así como los **argumentos** recibidos: 3 y 2
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/rec-02.png)
 
 En la **consola** podemos ver lo que ha ocurrido. Si nos fijamos en la **ventana del segmento de datos**, si cambiamos la dirección a la de la pila, podemos ver **todos los elementos** que se han **almacenado en ella**: las dos direcciones de retorno y los argumentos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/rec-01.png)
 
 ## Recursividad en cadenas
 
@@ -521,7 +521,7 @@ Las **cadenas de caracteres** que estamos utilizando las definimos como **secuen
 
 Por ejemplo, si tenemos la **cadena** "Hola", en su interior encontramos la **cadena** "ola", que a su vez tiene la **cadena** "la", que a su vez tiene la cadena "a"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/cadenas-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/cadenas-01.png)
 
 Puesto que para acceder a una cadena usamos el **puntero a su primer carácter**, basta con incrementar este puntero en una unidad para seleccionar la siguiente subcadena
 
@@ -601,7 +601,7 @@ def count_char(cad, car):
 
 En esta **animación** se muestra en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/Ej03-1.gif)
 
 ### Ejercicio 4
 
@@ -624,7 +624,7 @@ def conv(cad):
 ```
 En esta **animación** se muestra en funcionamiento:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/Ej04-1.gif)
 
 La **subrutina conv()** debe estar en un **fichero separado**
 
@@ -651,7 +651,7 @@ función cifrar(cad1, cad2, K):
 ```
 En esta **animación** se muestra en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L11/Ej05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L11/Ej05-1.gif)
 
 La **subrutina cifrar()** debe estar en un **fichero separado**
 
@@ -792,7 +792,7 @@ El **programa principal** llama a count_down(9) y termina. Todas las funcniones 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

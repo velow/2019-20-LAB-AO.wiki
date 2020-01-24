@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L08/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/blob/master/wiki/L08/Portada/Portada.png)
 
 # Sesión Laboratorio 8: Práctica 3-2
 
@@ -141,7 +141,7 @@ msg2:   .string "\nCódigo ASCII: "
 
 **Ensamblamos** y **ejecutamos** el programa:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/ascii-01.png)
 
 En el programa fuente indicamos que queremos cargar en el registro t0 el carácter 'g'. El ensamblador lo convierte a ASCII, y lo que se **almacena en t0** es **103**. Según al servicio que se llame, este número se interpreta de una forma u otra. El servicio **PRINT_CHAR** lo **interpreta como ASCII**, e imprime su carácter equivalente: **'g'**. El servicio **PRINT_INT** lo **interpreta como un número enter**o, imprimiendo en la consola **103**. Pero en todo momento, lo que está almacenado en t0 es el numero 103 en binario **01100111** (0x67)
 
@@ -166,7 +166,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 En esta **animación** se muestra en funcionamiento, usando **ipython3**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.gif)
 
 ### Códigos ASCII de los dígitos decimales
 
@@ -232,7 +232,7 @@ msg2:   .string "\nNumero 2: "
 
 Lo **ensamblamos** y lo **probamos**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/ascii-02.png)
 
 Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en decimal. Al imprimir el **número 2**, obtenemos el **dígito 2**, como era de esperar
 
@@ -240,11 +240,11 @@ Al **imprimir '2'** como número, obtenemos su código ASCII, que es **50** en d
 
 Las **cadenas** pueden contener cualquier carácter. En muchas ocasiones **contienen dígitos decimales**. Así, por ejemplo, la **cadena "255"** está formada por **3 caracteres** más el '\0' final. NO ES UN NUMERO. En memoria está almacenada de esta forma:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-01.png)
 
 En ese dibujo se han representado los **caracteres entrecomillados**, pero en realidad lo que está almacenado es su **código ASCII**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-02.png)
 
 En este **programa de ejemplo** vemos la diferencia. En el **segmento de datos** almacenamos la cadena "255" y a continuación el número 255, que ocupa un byte
 
@@ -262,11 +262,11 @@ num:   .byte 255
 
 **Ensamblamos** el programa y miramos lo que hay en el **segmento de datos**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-03.png)
 
 Si lo miramos en **ASCII**, veremos los dígitos '2', '5' y '5'
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-04.png)
 
 Para practicar la programación del RISC-V, veremos cómo hacer **conversiones** entre **cadenas con dígitos numéricos** y su **número correspondiente**. ¿Cómo transformar la cadena "255" en el número 255?
 
@@ -305,7 +305,7 @@ En este programa en ensamblador se muestra un **ejemplo** de conversión del car
 
 Lo **ensamblamos** y lo **probamos**. Nos fijamos en los registros: **t1 contiene 0x32** (el ASCII del dígito 2), mientras que **t2 contiene 0x02**: que es el **número 2**.  Hemos convertido el carácter '2' en su número correspondiente 2 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-05.png)
 
 ### Números de 2 dígitos
 
@@ -313,7 +313,7 @@ Para **convertir a número** una cadena con **dos dígitos** hay que multiplicar
 
 Por ejemplo, si tenemos la **cadena "23"**, en memoria se representaría así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/ascii-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/ascii-03.png)
 
 Como sabemos que tiene **2 dígitos**, directamente podemos calcular la fórmula:
 
@@ -325,7 +325,7 @@ Donde **n1** es el dígito de las decenas convertido a número y **n0** dígito 
 
 La **operación de multiplicación** en el RISCV es **mul**, y tiene la **misma sintáxis** que la suma add
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/mul-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/mul-01.png)
 
 En este **ejemplo** se implementa la conversión de la cadena "23" a su número
 
@@ -397,7 +397,7 @@ fin:
 
 Lo **ensamblamos** y lo **probamos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/conversion-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/conversion-06.png)
 
 ### Conversión de cualquier cadena a número
 
@@ -452,7 +452,7 @@ sb t1, 0(t0) #-- Escribir el carácter de t1 en la posición actual de la cadena
 
 5. **Detección del final**: El final de la cadena lo detectamos bien usando el carácter de terminación '\0' o bien el carácter '\n' que se introduce siempre al final de la cadena (antes del '\0') al invocar el servicio READ_STRING. Hay que leer el carácter actual, y si es alguno de esos, hemos terminado de recorrer la cadena
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-01.png)
 
 En este **ejemplo** se **recorre** una cadena definida en **tiempo de compilación** y se sustituyen todos los caracteres 'a' por 'i'
 
@@ -513,11 +513,11 @@ fin:
 
 La cadena original es "Holaaaa". Tras su modificación se imprime en la consola y se obtiene "Holiiii"
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-02.png)
 
 En esta animación se muestra en acción. Inicialmente se ve que en la memoria está "Holaaaa". Tras la ejecución, la cadena se ha **modificado en memoria**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-03.gif)
 
 ### Copias
 
@@ -525,7 +525,7 @@ La **copia** o duplicado de cadenas es una operación **muy frecuente**. Para re
 
 El proceso de copia se **resume** en este dibujo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-04.png)
 
 Es **muy importante** copiar también el **caracter de terminación** '\0'
 
@@ -541,19 +541,19 @@ Antes de empezar a programar, hay que pensar **cómo resolver el problema** (el 
 
 * Una vez que el usuario **ha introducido la cadena**, quedará **almacenada en memoria** y tendremos un puntero que apunta al primer carácter 
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-01.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-01.png)
 
 * Utilizaremos **dos punteros**, uno que apunte al **carácter izquierdo** y otro al **derecho**. Para obtener el puntero derecho, copiamos el puntero inicial y lo incrementamos hasta llegar al '\0' (detectar el final de la cadena) y luego retrocedemos 2 caracteres, para apuntar al carácter de la derecha
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-02.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-02.png)
 
 * **Leemos** los **caracteres** apuntados por ambos punteros. Si son **diferentes**, la palabra **NO es un palíndromo**, por lo que terminamos. Pero si son **iguales**, hay que **actualizar los punteros** para apuntar a los siguientes caracteres. El puntero izquierdo lo **incrementamos**, y el derecho lo **decrementamos**
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-03.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-03.png)
 
 * **Repetimos** la operación anterior. Cuando llegamos a la situación en la que los punteros "se cruzan" (el derecho es menor o igual que el izquierdo) entonces sabemos que la palabra **SÍ es un palíndromo**, y terminamos
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-04.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L07/palindromo-04.png)
 
 Este es el **código**
 
@@ -661,7 +661,7 @@ fin:
 
 En esta **animación** se muestra en funcionamiento. Al introducir la palabra "hola", nos indica que **NO** es un palíndromo. Pero si introducimos "rotor" la detecta correctamente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/cadena-op-05.gif)
 
 ## Actividades NO guiadas
 
@@ -673,13 +673,13 @@ En esta **animación** se muestra en funcionamiento. Al introducir la palabra "h
 
 Su **funcionamiento** se muestra en esta **animación**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej01-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej01-1.gif)
 
 ### Ejercicio 2
 
 **Escribe** un programa que pida al usuario que introduzca un **carácter** y que imprima su **código ASCII**. Su **funcionamiento** se muestra en esta **animación**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej02-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej02-1.gif)
 
 ### Ejercicio 3
 
@@ -687,31 +687,31 @@ Su **funcionamiento** se muestra en esta **animación**
 
 Una vez que se ha introducido un **carácter correcto**, se **convierte al número entero** que representa y se **imprime** en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej03-1.gif)
 
 ### Ejercicio 4
 
 **Escribir** un programa para realizar la **conversión** de una cadena de 2 caracteres en un **número**. Esta cadena se **pide al usuario**. **NO** se realizará **comprobación de errores**. Daremos por supuesto que los caracteres introducidos por el usuario son correctos. El **resultado de la conversión** se imprime en la **consola**. Usar la fórmula  num = (d1 - 48) * 10  + (d0 - 48), donde **d1** es el primer carácter de la cadena y **d0** el segundo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej04-1.gif)
 
 ### Ejercicio 5
 
-**Escribir** un programa para **pedir al usuario** una **cadena** de como **máximo 10 caracteres** y convertirla a un **número** entero. **NO** se realizará una comprobación de **errores**. Debes implementar el **algoritmo** descrito en este [apartado](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L8:-Practica-3#conversi%C3%B3n-de-cualquier-cadena-a-n%C3%BAmero). En esta **animación** se muestra su **funcionamiento**
+**Escribir** un programa para **pedir al usuario** una **cadena** de como **máximo 10 caracteres** y convertirla a un **número** entero. **NO** se realizará una comprobación de **errores**. Debes implementar el **algoritmo** descrito en este [apartado](https://github.com/velow/2019-20-LAB-AO/wiki/L8:-Practica-3#conversi%C3%B3n-de-cualquier-cadena-a-n%C3%BAmero). En esta **animación** se muestra su **funcionamiento**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej05-1.gif)
 
 ### Ejercicio 6
 
 **Modificar** el programa del ejercicio anterior para que el usuario pueda introducir también **números negativos** como cadenas, usando el carácter '-' al comienzo, y que se convierta la cadena correctamente al número positivo o negativo que le corresponda. **NO** se realizará una comprobación de **errores**. Se dará por sentado que el número introducido por el usuario es correcto (y que no tiene caracteres extraños)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej06-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej06-1.gif)
 
 ### Ejercicio 7
 
 **Escribe** un programa que **pida una cadena** al usuario y que se almacene al **comienzo** del segmento de datos. Luego el programa la **copiará** a otra posición de memoria. Finalmente **imprimirá** la cadena copia en la consola
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej07-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej07-1.gif)
 
 ### Ejercicio 8 
 
@@ -719,7 +719,7 @@ Una vez que se ha introducido un **carácter correcto**, se **convierte al núme
 
 En esta **animación** se muestra en funcionamiento, para un cifrado con **K=5**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej08-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej08-1.gif)
 
 ### Ejercicio 9
 
@@ -727,7 +727,7 @@ En esta **animación** se muestra en funcionamiento, para un cifrado con **K=5**
 
 Este es un ejemplo de **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej09-1.gif)
 
 ### Ejercicio 10
 
@@ -735,14 +735,14 @@ Este es un ejemplo de **funcionamiento**:
 
 En esta **animación** se muestra un ejemplo de **funcionamiento**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L08/Ej10-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L08/Ej10-1.gif)
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

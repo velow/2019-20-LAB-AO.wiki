@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/Portada/Portada.png)
 
 # Sesión Laboratorio 5: Práctica 2-2
 
@@ -106,7 +106,7 @@ A partir de ahora, **SIEMPRE USAREMOS LOS NOMBRES ABI**
 
 En la **columna de la izquierda**, dentro de la ventana de **registros** del simulador RARs, están puestos los **nombres ABI** de los registros. En la columna central se encuentra el número de registro real: x0,x2,x3... omitiendo la x. 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/regs-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/regs-01.png)
 
 ### Ejemplo: Cálculo de una expresión
 
@@ -162,7 +162,7 @@ Sabemos que *li* es una **pseudo-instrucción**, y que el ensambaldor la transfo
 addi x5, x0, 1
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/regs-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/regs-02.png)
 
 También observamos que en los registro **t0**, **t1** y **t2** contienen los valores iniciales: **1**, **2** y **3**. Y que efectivamente en **t6** se encuentra el resultado final: **t6 = 7**
 
@@ -174,13 +174,13 @@ El **mecanismo** que tienen nuestros programas para utilizar **servicios** propo
 
 Esta idea está esquematizada en la siguiente **figura**. Una vez que nuestro programa se **empieza a ejecutar**, en cualquier momento se puede realizar una **llamada al sistema** para **acceder** a uno de los servicios que ofrece, como por ejemplo imprimir un número en la consola, o leerlo de ella
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-01.png)
 
 En ese momento, el **control** lo toma el **sistema operativo**, que realiza la acción pedida. Una vez finalizada, **devuelve el contro**l a nuestro **programa**, que se sigue ejecutando hasta que se **termina**
 
 El **sistema operativo**, en nuestro simulador, se encuentra en las **direcciones bajas**, mientras que nuestro **programa** está en el **segmento de código**. El esquema anterior lo podemos representar también de esta forma:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-02.png)
 
 **Arranca** nuestro programa(1), que se encuentra en el segmento de código (empieza en 0x00400000). En un momento determinado se realiza una **llamada al sistema**(2), por lo que el control se pasa al **sistema operativo**(3) (cuyo código está en la región debajo del segmento de código). Al finalizar **devuelvel** el control otra vez a nuestro programa (4).  Nuestro programa puede realizar **tantas llamadas al sistema como sea** conveniente, aunque en la figura, por simplicidad, sólo se ha esquematizado una. Por último nuestro programa **termina** (5) 
 
@@ -188,13 +188,13 @@ El **sistema operativo**, en nuestro simulador, se encuentra en las **direccione
 
 Para realizar una **llamada al sistema** utilizamos la instrucción **ecall**. Desde el **menú de ayuda** (Tecla F1) tenemos acceso a todas las llamadas al sistema disponibles en el simulador RARs. Están en la pestaña **syscalls**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-03.png)
 
 Cada **servicio** proporcionado por el sistema operativo tiene asignado **un número**, que debemos introducir en el **registro a7**. Además, si el servicio necesita de unos parámetros de entrada, se los pasaremos a través de los registros a0, a1 y a2. Los valores devueltos por el servicio estarán en a0 y a1. Todo esta información está disponible en la ayuda. La primera columna indica el **Nombre del servicio** y la segunda su **código**
 
 Así, por ejemplo, el primer servicio mostrado en la ayuda es la llamada al sistema **prinInt**, cuyo código es **1**. Nos permite **imprimir un número entero en la consola**. Como **parámetro de entrada** hay que introducir el **número a imprimir** en el **registro a0**. El servicio no devuelve ningún valor. En las siguientes secciones veremos **ejemplos** de uso
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
 
 ### Puntos de entrada y salida del programa principal
 
@@ -202,11 +202,11 @@ Vamos a entender qué es lo que ocurre en un **sistema RISC-V** desde que lo **e
 
 Típicamente realiza la **inicialización** y se queda **esperando**. En un momento determinado, le decimos que **arranque** nuestro **programa**, por lo que le pasa el **control**, y comienza su ejecución. Nuestro programa tiene una dirección, llamada **punto de entrada**, que es donde se encuentra **la primera instrucción**. De forma **genérica**, lo esquematizamos así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-05.png)
 
 Sabemos que en el RARs el **punto de entrada** está en la dirección **0x00400000**. Una vez que el sistema operativo nos pasa el control,  nuestro programa realiza los cálculos que sean y **termina**. Esta operación de "terminación" significa que hay que **devolver el control** otra vez al **sistema operativo**. Para ello hay que **invocar** la llamada al sistema **EXIT**. En esta figura se muestra el mismo esquema anterior, pero particularizado para el **mapa de memoria del RARS**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-06.png)
 
 El lugar donde se invoca el **servicio exit** se denomina **punto de salida**
 
@@ -220,7 +220,7 @@ Vamos a probar **nuestra primera llamada al sistema**, que será el **servicio d
 
 Si miramos el **servicio de EXIT** en la **ayuda**, vemos que tiene el **código 10**, y que no hay que pasarle ningún argumento (ni de entrada ni de salida):
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/exit-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/exit-01.png)
 
 En este **programa** estamos invocando el **servicio Exit**. Es un programa que no hace nada: en cuanto recibe el control del sistema operativo, lo devuelve otra vez (termina)
 
@@ -269,7 +269,7 @@ Para **practicar** con las **llamadas al sistema**, vamos a invocar el servicio 
 
 Primero miramos los **parámetros** que tiene el **servicio PrintInt**, así como su **código de servicio**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/ecall-04.png)
 
 El código es el **1** (registro a7), y como **entrada** hay que pasarle le valor a imprimir en el **registro a0**. Este es el programa que muestra el número 200 en la consola. Utilizamos **constantes** para los dos servicios utilizados: **PRINT_INT** y **EXIT**
 
@@ -299,13 +299,13 @@ El código es el **1** (registro a7), y como **entrada** hay que pasarle le valo
 
 Lo **ensamblamos** y lo **ejecutamos**. Vemos que aparece el numero **200** en la **consola**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_int-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/print_int-01.png)
 
 ### ReadInt: Leyendo un número entero de la consola
 
 Vamos a probar ahora el servicio ReadInt, que nos permite leer un número entero desde la consola. Primero miramos la documentación, para ver el código y los argumentos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-01.png)
 
 Su **código** es **5**. No hay que pasarle **ninún argumento de entrada**. El número introducido por el usuario se devuelve en el **registro a0**
 
@@ -336,15 +336,15 @@ Para **probarlo** vamos a hacer un programa que almacene en el **registro t0** e
 
 Lo **ensamblamos** y lo **ejecutamos**. Al arrancar el programa se queda **esperando** a que introduzcamos un número en la **consola**. Vemos que en la consola aparece el **cursor**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-02.png)
 
 Introducimos el **número 200** (por ejemplo) y apretamos **ENTER**. El programa termina. En la derecha vemos que el **registro t0** tiene el valor que hemos introducido
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-03.png)
 
 En esta **animación** se muestra el programa completo en **funcionamiento**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-04.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-04.gif)
 
 #### Activando el diálogo de entrada
 
@@ -352,11 +352,11 @@ Para hacer **más sencilla** la **entrada de datos**, se pueden activar las **ve
 
 Esta opción se activa en el menú **Settings/Pop up dialog for input syscalls (5,6,7,8,12)** 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-05.png)
 
 Ahora, al **ejecutar** el programa nos aparecerá la **ventana de diálogo** pidiéndolos el **número entero**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/read_int-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/read_int-06.png)
 
 El programa funciona exactmente igual, simplemente que la entrada de datos es más visual. En esta **animación** se muestra en **funcionamiento**
 
@@ -364,7 +364,7 @@ El programa funciona exactmente igual, simplemente que la entrada de datos es m�
 
 Podemos **imprimir** cualquier **carácter ASCII** mediante el **servicio PrintChar**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_char-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/print_char-01.png)
 
 El **código** de servicio es el **11**. En el **registro a0** se introduce el **valor ascii** del carácter a imprimir. Las **constantes ASCII** se pueden introducir bien con su número, decimal o hexadecimal, o bien directamete como el carácter entre **comillas simples**: *'a'*, *'\n'*, *'Z'*, etc...
 
@@ -397,7 +397,7 @@ En este **ejemplo** se imprime el **carácter 'A'**, pasándole su código ASCII
 
 Lo **ensamblamos** y lo **ejecutamos**. En la consola veremos que aparece la A, y dos líneas más abajo la de finalización del programa (porque hay un salto de línea)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/print_char-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/print_char-02.png)
 
 ## Usando el RARs en línea de comandos
 
@@ -411,7 +411,7 @@ java -jar rars1_3_1.jar print_int.s
 
 El programa se ensambla y se ejecuta. Vemos el resultado: aparece 200 en la consola y el programa termina. No se ha abierto en ningún momento la interfaz gráfica
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-01.png)
 
 También podemos ejecutar el **ejemplo read_int**. En este caso, el programa se queda **esperando** a que introduzcamos el **valor** por la **consola**. Le pasamos el **parámetro t0** para que al terminar imprima el valor del registro t0. Y con el **parámetro dec** le decimos que lo muestre en decimal
 
@@ -421,11 +421,11 @@ java -jar ../rars1_3_1.jar t0 dec read_int.s
 
 **Introducimos** un valor, por ejemplo **600**. Termina y nos imprime el valor del **registro t0**, que efectivamente vale 600 en decimal:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-02.png)
 
 En esta **animación** se muestra su **funcionamiento**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L05/rars-consola-03.gif)
 
 ## Actividades NO guiadas
 
@@ -483,7 +483,7 @@ Para probarlo, bajar la velocidad a **29 instrucciones por segundo**. De esta fo
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

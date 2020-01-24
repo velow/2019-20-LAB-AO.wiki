@@ -46,7 +46,7 @@
 
 ### Sesión 9
 
-Solución a los ejercicios de la [Sesión de laboratorio L9:4-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L9:-Practica-4)
+Solución a los ejercicios de la [Sesión de laboratorio L9:4-1](https://github.com/velow/2019-20-LAB-AO/wiki/L9:-Practica-4)
 
 #### Ejercicio 1
 
@@ -1271,7 +1271,7 @@ msg2:   .string "\nNumero: "
 
 ### Sesión 10  
 
-Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L10:-Practica-4)
+Solución a los ejercicios de la [Sesión de laboratorio L10:4-2](https://github.com/velow/2019-20-LAB-AO/wiki/L10:-Practica-4)
 
 #### Ejercicio 1
 
@@ -2593,7 +2593,7 @@ descifrar:
 
 ### Sesión 11
 
-Solución a los ejercicios de la [Sesión de laboratorio L11:4-3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L11:-Practica-4#ejercicio-1)
+Solución a los ejercicios de la [Sesión de laboratorio L11:4-3](https://github.com/velow/2019-20-LAB-AO/wiki/L11:-Practica-4#ejercicio-1)
 
 #### Ejercicio 1
 
@@ -3953,7 +3953,7 @@ fin:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

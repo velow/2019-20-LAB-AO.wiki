@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Portada/Portada.png)
 
 # Sesión Laboratorio 12: Práctica 5-1
 
@@ -84,7 +84,7 @@ Los programas utilizan **estructuras de datos** para implementar los **algoritmo
 
 El **montículo** es la zona de la memoria destinada a la **reserva dinámica**. Es una zona que **crece hacia arriba** (hacia direcciones altas) y al igual que la pila, va variando su tamaño. El **mapa de memoria** que incluye todas las zonas que ya conocemos es este 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/monticulo-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/monticulo-01.png)
 
 El montículo, en el simulador RARs, se encuentra situado a partir de la **dirección 0x1004000**. Es una zona de memoria que **controla el sistema operativo**, y por tanto tenemos que usar una **llamada al sistema** para reservar la **memoria dinámica** que queramos usar
 
@@ -92,7 +92,7 @@ El montículo, en el simulador RARs, se encuentra situado a partir de la **direc
 
 Para **utilizar** la memoria disponible en el montículo se la tenemos que pedir al **sistema operativo**. Esta operación se conoce como **reserva de memoria**. La realizamos invocando el **servicio 9** del **sistema operativo**. Le pasamos como parámetro el **número de bytes** que queremos reservar, por **a0**, y devuelve la **dirección** de la zona asignada, también por a0
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/reserva-01.png)
 
 El puntero devuelto es **múltiplo de 4**, por lo que siempre se nos reservarán **un número entero de palabras**. Así, si le solicitamos que nos reserve 1 byte, en realidad nos reserva una palabra (4 bytes)
 
@@ -127,7 +127,7 @@ En nuestro primer **ejemplo** reservaremos una **palabra** (4 bytes) y almacenar
 
 Lo **ejecutamos** y observamos los **registros**. La dirección asignada la vemos en **a0**. Es la **0x10040000**, justamente la primer dirección del montículo. En la parte inferior, en la **ventana de visualización** de los datos seleccionamos el **Heap** y comprobamos que se ha almacenado en la primera posición el valor **0xCACABACA**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/reserva-02.png)
 
 El servicio de reserva de memoria se denomina **SBRK**. A partir de ahora definiremos la **constante SBRK** con el **valor 9** y lo incluiremos en el fichero **servicios.asm** para usarlo en el resto de ejemplos y ejericicios
 
@@ -195,13 +195,13 @@ Como segundo ejemplo, reservaremos **dos bloques de 10 bytes**, almacenaremos **
 
 Lo **ejecutamos** y miramos lo que se ha almacenado en el **Heap**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/reserva-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/reserva-03.png)
 
 Observamos que **los bloques de la reserva están alineados**: es decir, que la primera palabra del segundo bloque empieza en una dirección **múltiplo de 4**
 
 Así es como queda el **HEAP** al ejecutar el programa
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L11/src/heap-01.svg)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L11/src/heap-01.svg)
 
 ### Liberando la memoria reservada
 
@@ -217,7 +217,7 @@ En este apartado vamos a ver todos los **conceptos generales** comunes a **todas
 
 Ya sabemos **reservar bloques de memoria**. Lo representamos de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-01.png)
 
 El sistema operativo nos devuelve la **dirección del bloque reservado** en a0. Es un **puntero** a ese bloque. Lo representamos mediante una **flecha** que sale del registro a0 y llega a la base del bloque: es la dirección de la **primera palabra** del bloque. A partir de esa dirección, y dado que conocemos el **tamaño del bloque**, podemos acceder a cualquier de las **palabras intermedias** usando las instrucciones **lw** y **sw** aplicando un **offset**:  0(a0), 4(a0), 8(a0), etc...
 
@@ -225,17 +225,17 @@ Es muy importante **NO perder nunca el puntero a ese bloque**. Si lo perdemos, n
 
 Por ello, si ahora **queremos crear otro bloque**, tendremos que **guardar** el puntero del bloque, que tenemos ahora en a0, en otro registro o en otra posición de memoria. Por ejemplo, vamos a guardarlo en s0. Esto lo representamos gráficamente así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-02.png)
 
 **Tenemos dos punteros**, que apuntan al **mismo bloque**. Ahora ya podemos reservar un **nuevo bloque** cuya dirección se guardará en a0. Como lo hemos copiado previamente, no lo perdemos. Ahora tenemos **dos bloques** con su **dos punteros** para acceder a ellos
  
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-03.png)
 
 ## Enlazando bloques
 
 Estos bloques de memoria los podemos **enlazar entre sí**, de forma que un **bloque contenga la dirección de otro bloque**. En el ejemplo que estamos haciendo, si **almacenamos a0** en la **primera palabra** del bloque 1, hacemos que el bloque 1 apunte al 2. Esto lo conseguimos con la instrucción:  *sw a0, 0(s0)*
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-04.png)
 
 Ahora los bloques se dice que están **enlazados**. Son por tanto parte de la **misma estructura**. Y en vez de bloques, los llamamos **nodos**, para indicar que son **elementos** que pertenecen a la **misma estructura de datos**. Hemos definido una estructura de datos, que tiene **dos nodos diferentes**
 
@@ -243,7 +243,7 @@ También vemos que el nodo 2 está **referenciado** dos veces. Está apuntado po
 
 Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la estructura de datos que nos queda la representamos de esta forma
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-05.png)
 
 **Todos los nodos están referenciados**. Para acceder al nodo 1 hay que usar el registro s0. Y para acceder al nodo 2 la primera palabra del nodo 1
 
@@ -251,7 +251,7 @@ Si ahora usamos el registro a0 para otra cosa, perdemos una referencia, y la est
 
 **Combinando** estas dos acciones simples: **creación** de un bloque y **enlazado**, construimos estrucutras de datos mucho **más complejas**. En el caso más **general**, los nodos puedes ser todos diferentes entre sí, y estar enlazados con muchos otros nodos (no sólo con uno)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/estructura-dat-06.png)
 
 ## Listas enlazadas
 
@@ -261,7 +261,7 @@ En una lista **todos los nodos son iguales**: tienen el **mismo tamaño** y la *
 
 Este es un ejemplo de una **representación** de una lista simplemente enlazada, de **3 nodos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-01.png)
 
 En todos los nodos hay un campo que contiene el **enlace al siguiente nodo**: es un **puntero**. Contiene la dirección de memoria en donde se encuentra almacenado el siguiente nodo. Un **valor de 0** (NULL) indica que es **el último**. Gráficamente lo indicamos con el **símbolo** de **conexión a tierra**
 
@@ -273,11 +273,11 @@ Para practicar vamos a trabajar con una **lista de número enteros**. Los nodos 
 
 Esta es la **estructura de los nodos**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-02.png)
 
 Este es el aspecto que tiene la lista cuando hemos introducido los **valores 1, 2** y **3**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-03.png)
 
 Para que sea más fácil su implementación, **esta lista crece hacia la izquierda**, de forma que el primer número introducido en realidad es el último en la lista, y el último introducido está en el primer nodo
 
@@ -366,11 +366,11 @@ Para probar la **subrutina create()** y comprobar que funciona bien, usamos este
 
 Lo **ejecutamos**, seleccionamos la visualización del **HEAP** y comprobamos que primero hay almacenado un 0 y luego un 1
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-04.png)
 
 El **nodo creado** lo representamos así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-05.png)
 
 ### Creando la lista
 
@@ -405,11 +405,11 @@ Como ejemplo, creamos una **lista con 3 nodos**, cuyos datos serán 1, 2 y 3. Ba
 
 Lo **ejecutamos**. Vemos en el HEAP cómo efectivamente están los **3 nodos**. El primer campo de cada nodo contiene la **dirección del siguiente nodo**, salvo el primero que contiene **0**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-06.png)
 
 En este dibujo se muestra el **Heap**, y cómo la lista creada está **mapeada** en él
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-07.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-07.png)
 
 ### Imprimiendo la lista
 
@@ -513,7 +513,7 @@ Para probarlo ampliamos el **programa principal** que ya teníamos, para llamar 
 ```
 Ahora lo **ejecutamos**. Vemos que se imprime en la consola, en orden inverso. Claro, es por el orden en el que hemos creado la lista (por la izquierda)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-08.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-08.png)
 
 #### Algoritmo recursivo
 
@@ -521,7 +521,7 @@ Las **listas**, al igual que sucecía con las cadenas, son **elementos recursivo
 
 En el ejemplo que estamos haciendo, según el **puntero de acceso** a la lista usado, tendremos una lista de tres elementos, de dos, de uno o una lista vacía. Estas sublistas están contenidas en la lista original
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/lista-09.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/lista-09.png)
 
 El **algoritmo** que implementaremos para **imprimir la lista** de forma **recursiva** es el siguiente:
 
@@ -613,7 +613,7 @@ Escribe un **programa principal** para pedir al usuario que introduzca **número
 
 Reutilizar las funciones creadas en la sesión: **create()** y **print()**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Download/Ej-01-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Download/Ej-01-1.gif)
 
 ### Ejercicio 2
 
@@ -639,13 +639,13 @@ def print_inv(l):
 
 En esta **animación** se muestra en funcionamiento. Los números impresos salen en el mismo orden en que fueron introducidos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-02-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Ej-02-1.gif)
 
 ### Ejercicio 3
 
 Escribir la **función len()** que calcule la **longitud de una lista**, usando un **algoritmo iterativo**. Tiene como **argumento de entrada** el puntero a la lista, y devuelve el número nodos que tiene. **Modificar** el programa principal del ejercicio 1 para que pida al usuario la lista de número, que llame a la funcion len() y que imprima la longitud de la lista
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Ej-03-1.gif)
 
 ### Ejercicio 4
 
@@ -665,7 +665,7 @@ Utilizar el **mismo programa principal** que en el ejercicio 4
 
 Implementar la **función sum()** que realiza la suma de todos los elementos de la lista, mediante un **algoritmo iterativo**. Se le pasa como argumento el puntero a la lista y devuelve su suma.  Utilizar el **programa principal** del ejercicio 1 para introducir la lista
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Ej-05-1.gif)
 
 ### Ejercicio 6
 
@@ -727,7 +727,7 @@ Así, el **tamaño** de cada nodo será de 24 bytes: 4 bytes para el campo NEXT 
 
 En esta **animación** se muestra el programa en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-09-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Ej-09-1.gif)
 
 
 ### Ejercicio 10
@@ -736,7 +736,7 @@ Crear un **programa principal**, usando la lista del ejericicio 9, para pedir al
 
 Un ejemplo de ejecución se muestra en esta **animación**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L12/Ej-10-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L12/Ej-10-1.gif)
 
 
 # Autores
@@ -744,7 +744,7 @@ Un ejemplo de ejecución se muestra en esta **animación**:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

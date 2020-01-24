@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Portada/Portada.png)
 
 # Sesión Laboratorio 9: Práctica 4-1
 
@@ -124,7 +124,7 @@ Definimos **programa principal** como el **código** que está comprendido entre
 
 Esto lo **esquematizamos** con el siguiente **diagrama**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-01.png)
 
 El **programa** de ejemplo, que realiza la **tarea 1**, es el siguiente:
 
@@ -169,7 +169,7 @@ msg_tarea1:	.string "\nTAREA 1\n"
 
 Lo **ensamblamos** y lo **ejecutamos**. En la consola vemos el mensaje de que la TAREA 1 se ha ejecutado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-03.png)
 
 ### Repetición de la tarea 1
 
@@ -177,7 +177,7 @@ Supongamos que ahora nuestro proyecto ha sufrido **modificaciones** y es necesar
 
 Con lo que sabemos hasta ahora, nuestra única opción es hacer "copy" y "paste" del **código de la tarea 1**. El **esquema** quedaría ahora así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-02.png)
 
 Y este es el **código**:
 
@@ -222,7 +222,7 @@ msg_tarea1:	.string "\nTAREA 1\n"
 
 Al **ensamblarlo** y **ejecutarlo**, vemos dos veces el mensaje que saca la tarea 1, como era de esperar
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-04.png)
 
 ### Análisis del programa
 
@@ -243,7 +243,7 @@ El **diseño correcto** es convertir la **tarea 1** en una **función** o **subr
 
 El **esquema** es el siguiente:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-05.png)
 
 Ahora el **programa principal** realiza una **llamada a la subrutina**. Se ejecuta la **tarea 1**. Y esta **devuelve el control** al punto del programa principal desde donde se **invocó**
 
@@ -269,7 +269,7 @@ El **punto de salida** de la subrutina se define con la **instrucción ret**. Cu
 
 Estas ideas se esquematizan en esta **figura**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-06.png)
 
 El ejemplo anterior lo vamos a separar en el **programa principal** y la **subrutina tarea1**. Este es el **código**:
 
@@ -351,11 +351,11 @@ La **siguente instrucción** es otro **jal**, que vuelve a llamar a la **subruti
 
 El **punto de entrada** de la subrutina está dado por la **etiqueta tarea1**, cuyo valor lo podemos ver en la **tabla de símbolos**: 0x00400010
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-08.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-08.png)
 
 En esta **animación** vemos el proceso de ejecución. Al ejecutar ret, en cada caso salta hacia atrás a un lugar diferente. Al ejecutar las instrucciones jal se salta siempre a la dirección 0x00400010, donde comienza la subrutina, pero el salto al retornar es a una dirección diferente, dependiendo de desde dónde se haya llamado
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-07.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-07.gif)
 
 ## El registro ra
 
@@ -402,11 +402,11 @@ El procesador **salta** a la dirección **0x0040000c**, que es el **punto de ent
 
 En esta **animación** lo vemos en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-09.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-09.gif)
 
 En realidad **jal / ret** son pseudoinstrucciones. En el ejemplo anterior, el ensamblador las ha convertido a las **instrucciones reales**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-10.png)
+![](https://github.com/velow/2019-20-LAB-AO/blob/master/wiki/L09/subrutina-10.png)
 
 El **salto a la subrutina** se hace mediante la instrucción:
 
@@ -431,7 +431,7 @@ El **convenio** establecido para el **paso de parámetros** y de **valores de re
 * El **programa principal** envía datos a la subrutina mediante los **registros a0-a7** (¡¡¡Y SÓLO ESOS!!!). Además se hace en orden: si sólo tiene un argumento, se pasa por a0. Si tiene dos, se pasa el primero por a0 y el segundo por a1. Y así sucesivamente
 * La **subrutina** devuelve los **valores de retorno** en los **registros a0 y a1**, también en orden. Si sólo devuelve un valor, tiene que ser por a0
 
-![](https://github.com/myTeachingURJC/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
+![](https://github.com/velow/2018-19-LAB-AO/raw/master/wiki/L08/subrutina-04.png)
 
 ### Ejemplo: función de incremento
 
@@ -575,7 +575,7 @@ incrementar:
 
 **Ensamblamos** el programa y lo **ejecutamos**. En la consola vemos primero el número 2 y debajo el 3: es el 2 incrementado en una unidad por nuestra función
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-11.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-11.png)
 
 
 ### Separación por ficheros
@@ -651,11 +651,11 @@ incrementar:
 
 Para que el **simulador** pueda **generar** correctamente el código máquina cuando hay **varios ficheros**, tennemos que **abrir todos los ficheros implicados** (y sólo esos ficheros) en las pestañas del editor y **activar** la opción: **settings/assemble all files currently open**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-12.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-12.png)
 
 Ahora **NOS SITUAMOS SOBRE EL PROGRAMA PRINCIPAL** y lo ensamblamos. Si tenemos activada la visualización de la **tabla de símbolos**, veremos que la **etiqueta incrementar** está marcada como **global**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-13.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/subrutina-13.png)
 
 Lo ejecutamos normalmente
 
@@ -775,7 +775,7 @@ msg_saludo: .string "Hola!\n"
 
 3. **Modificar** el programa principal para que **llame a la función saludar 2 veces** y nos aparezca el saludo dos veces por tanto (no usar bucle, sino simplemente llamar a la función dos veces seguidas)
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej01-3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej01-3.png)
 
 ### Ejercicio 2
 
@@ -787,7 +787,7 @@ Tanto el **programa principal** como la subrutina deben estar en **ficheros sepa
 
 En esta **animación** lo puedes ver en funcionamiento. Se ha ejecutado **2 veces**, con valores distintos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej02-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej02-1.gif)
 
 ### Ejercicio 3
 
@@ -800,7 +800,7 @@ Este sería el **propotitpo** de la nueva función:
 
 El **programa principal** deberá pedir al usuario que introduzca el carácter y la cantidad, y luego invocar a la función *linea* con ellos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej03-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej03-1.gif)
 
 ### Ejercicio 4
 
@@ -814,7 +814,7 @@ Tanto el **programa principal** como la subrutina deben estar en **ficheros sepa
 
 En esta **animación** se muestra en **funcionamiento**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej04-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej04-1.gif)
 
 ### Ejercicio 5
 
@@ -828,13 +828,13 @@ Hacer un **programa principal** en un fichero separado que pida al usuario una c
 
 En esta **animación** el programa se ejecuta **dos veces**, para ver su funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej05-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej05-1.gif)
 
 ### Ejercicio 6
 
 Usando la **función count** del ejercicio 5 (en su propio fichero) y la **función len** del ejecicio 4 (también en su propio fichero), crear un **programa principal** (en otro fichero) que pida al usuario una cadena, imprima su longitud, y luego imprima el número de veces que aparece el carácter 'a' y 'e'
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej06-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej06-1.gif)
 
 ### Ejercicio 7
 
@@ -848,7 +848,7 @@ Escribe un **programa principal** para probar la función palindromo, que pida a
 
 En esta **animación** se muestra en **funcionamiento**. Se introduce las palabras "hola" y "rotor". La tercera vez se introduce la cadena vacía y el programa finaliza
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L09/Ej07-1.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L09/Ej07-1.gif)
 
 ### Ejercicio 8 
 
@@ -858,7 +858,7 @@ En esta **animación** se muestra en **funcionamiento**. Se introduce las palabr
 
 Hacer un **programa principal** que pida al usuario una cadena, llame a la función cifrar, imprima la cadena cifrada y finalice. Deberá estar en un fichero separado
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej08-1.gif)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/L08/Ej08-1.gif)
 
 ### Ejercicio 9
 
@@ -868,7 +868,7 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 
 Hacer un **programa principal** que pida al usuario una cadena, llame a la función upper, imprima la cadena en mayúsculas y finalice. Deberá estar en un fichero separado
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej09-1.gif)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/L08/Ej09-1.gif)
 
 ### Ejercicio 10
 
@@ -878,14 +878,14 @@ Hacer un **programa principal** que pida al usuario una cadena, llame a la funci
 
 Hacer un **programa principal** que pida al usuario una cadena, llame a la función atoi, imprima el número y finalice. Deberá estar en un fichero separado
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/L08/Ej05-1.gif)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/L08/Ej05-1.gif)
 
 # Autores
 
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Portada/Portada.png)
 
 # Sesión Laboratorio 2: Práctica 1-2
 
@@ -89,25 +89,25 @@ En esta asignatura estamos aprendiendo a **programar un procesador** en **lengua
 
 En la asignatura de **electrónica digital** aprendiste a **diseñar** y **construir** circuitos digitales a partir de **puertas lógicas** y **biestables**. Estos circuitos tienen **existencia física**. Para construirlos hay que colocar los **chips** y unirlos mediante cables
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/electronica-01.png)
 
 Los construimos con una **función específica**: sumar números (calculadora), contador, controlador de un robot, apertura de una cerradura mediante un código, alarma despertador...
 
 Si queremos **modificar** uno de estos circuitos para que haga otra cosa, no hay más remedio que **rediseñarlo**. Las conexiones que tiene ya NO valen. Hay que unir los componentes lógicos de otra forma, añadir nuevos componentes, y eliminar los no usados
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/electronica-02.png)
 
 Se dice que estos circuitos tienen la **lógica cableada**. Ya está unida. No podemos modificarla sin romper el circuito. Son por tanto unas **máquinas** que tienen **un único propósito**: aquel para el que fueron construidas
 
 Este es un ejemplo de un **circuito digital**, hecho con **puertas lógicas** y **registros**, cuyas uniones están en la placa (PCB). Es un transmisor-receptor digital. Si lo queremos modificar para añadir alguna funcionalidad, hay que rediseñar el circuito, y montar uno nuevo
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/electronica-03.jpg)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/electronica-03.jpg)
 
 ### Máquina universal: el procesador
 
 Sim embargo, con estos circuitos lógicos podemos construir una **máquina más general**. Una máquina cuya función no esté determinada a priori por sus componentes internos, sino por las **instrucciones** que **ejecute**. Así, la misma máquina física funcionará de una forma u otra según el **programa** que ejecute. Es el mismo hardware, pero cambiando el programa, hacemos que realice **funciones diferentes**. ¡Bienvenidos al mundo del **software**!
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/cpu-01.png)
 
 [Alan Turing](https://es.wikipedia.org/wiki/Alan_Turing) bautizó a esta máquina como [La máquina universal](https://es.wikipedia.org/wiki/M%C3%A1quina_de_Turing_universal), ya que se puede **programar** para comportarse como se quiera
 
@@ -115,7 +115,7 @@ El funcionamiento del procesador es muy sencillo. Las **instrucciones** son **n�
 
 En esta **animación** se muestra el funcionamiento. En la **memoria** hay **4 instrucciones**, en posiciones consecutivas: 20, 21, 22 y 23. El procesador accede a cada una de ellas secuencialmente, una detrás de otra, ejecutándolas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-02.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/cpu-02.gif)
 
 Sólo se muestran 4 instrucciones, pero el procesador continua ejecutando instrucciones **indefinidamente**. Una vez que está alimentado, nunca para. Es un circuito que está cableado para tener ese **comportamiento**: Ejecutar instrucciones una detrás de otra **sin parar**
 
@@ -125,15 +125,15 @@ En el procesador hay un **registro interno**, llamado **contador de programa** (
 
 **Animación**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-03.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/cpu-03.gif)
 
 Hay instrucciones que **cambian** el valor del contador de programa, que veremos más adelante. Al cambiar este valor, el procesador ejecutará instrucciones situadas en otras posiciones de memoria
 
 ### Instrucciones. Código máquina
 
-¿Y qué son las instrucciones? Son **números** almacenados en la memoria, que **representan acciones** a realizar por el procesador. Así, por ejemplo, el [programa contador](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L1:-Practica-1#un-programa-contador) que hicimos en la **sesión 1 del laboratorio** está formado por las **siguientes instrucciones** situadas a partir de la **dirección** de memoria **0x00400000**
+¿Y qué son las instrucciones? Son **números** almacenados en la memoria, que **representan acciones** a realizar por el procesador. Así, por ejemplo, el [programa contador](https://github.com/velow/2019-20-LAB-AO/wiki/L1:-Practica-1#un-programa-contador) que hicimos en la **sesión 1 del laboratorio** está formado por las **siguientes instrucciones** situadas a partir de la **dirección** de memoria **0x00400000**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/cpu-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/cpu-04.png)
 
 En el **RISC-V** que usamos las instrucciones son de **32-bits**, por lo que cada una ocupa **4 bytes**. Por eso la segunda instrucción está en la dirección 0x00400000 + 4 = **0x00400004** y la tercera en la **0x00400008**
 
@@ -152,7 +152,7 @@ ffdff06f
 ```
 Por ello usamos el **lenguaje ensamblador**. A cada instrucción del procesador le **asignamos** un nombre que tenga sentido, que denominamos **nemónico**. A cada instrucción "humana" en ensamblador, le corresponde una instrucción en **código máquina**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/asm-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/asm-01.png)
 
 La **traducción** de **lenguaje ensamblador** a **código máquina** se denomina **ensamblado**. Y la realiza un programa denominado **ensamblador**. 
 
@@ -185,7 +185,7 @@ bucle:
 
 Lo **ensamblamos**. En la pestaña **Execute**, vemos en las dos columnas de la izquierda la **dirección** de cada una de las instrucciones y el **código máquina** correspondiente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/contador-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/contador-01.png)
 
 Viendo esta **información** podemos responder a preguntas de este tipo:
 
@@ -197,21 +197,21 @@ Viendo esta **información** podemos responder a preguntas de este tipo:
 
 El RISC-V es de **32 bits**. Eso significa que podemos **acceder** hasta 2 elevado a 32 direcciones, lo que nos da un total de **4GiB** de almacenamiento. En cada **dirección** de memoria se **almacena 1 byte**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria2.png)
 
 Siempre que trabajemos con direcciones usaremos la **notación hexadeciamal**. Así, la dirección inicial es  **0x00000000** y la final **0xFFFFFFFF**  (que se puede pronunciar con el sonido "fffffffff", indicando que es una dirección muy alta :joy::joy::joy::joy:)
 
 Hay una zona especial, denominada **segmento de código** o **segmento de texto** (text). Es ahí donde se **almacena nuestro programa**. En el simulador RARs empieza en la dirección **0x00400000**. Esa será la dirección de comienzo SIEMPRE. Existen más zonas de la memoria que iremos aprendiendo. El conjunto de todas las direcciones disponibles, y el uso que se hace de ellas se denomina **mapa de memoria**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria.png)
 
 El **mapa de memoria** que usaremos en el RARs lo podemos ver desde en menú **Settings/Memory Configuration**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria3.png)
 
 Se nos abre una ventana nueva con toda la información. El mapa de memoria que tenemos es el que viene por defecto (Default). En la parte inferior comprobamos que la **dirección de comienzo** del **segmento de código** (.text base address) es la **0x00400000**. Además vemos las direcciones del resto de zonas, que estudiaremos más adelante
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria4.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/mapa-memoria4.png)
 
 Aunque siempre utilizaremos el **mapa de memoria** que viene por **defecto**, es interesante ver que hay otras disposiciones. Esto depende del **diseñador del sistema**. El **arquitecto software/hardware** que diseña el sistema digital con microprocesador es el que establece la disposición de los elementos de la memoria. En el RARs disponemos de 3 configuraciones diferentes, aunque en este laboratorio sólo usaremos la primera
 
@@ -248,7 +248,7 @@ bucle:
 
 Lo **ensamblamos** y echamos un primer vistazo al resultado obtenido:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-01.png)
 
 Nos fijamos en el **título de la ventana** debajo de la pestaña **Execute**: Dice **Text Segment**. Efectivamente, ahí encontraremos **información** sobre el **segmento de código**: Direcciones, código máquina, Instrucciones en ensamblador, etc...
 
@@ -263,7 +263,7 @@ Nos fijamos en el **título de la ventana** debajo de la pestaña **Execute**: D
 
 Esta última pregunta es muy interesante... Vamos a fijarnos en el **último dígito** de la **dirección** de cada **instrucción**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-02.png)
 
 Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recordemos que la C en hexadecimal es el número 12). Esto es así porque las instrucciones del segmento de código **DEBEN** estar **alineadas**. Si alguna no estuviese en una dirección múltiplo de 4, se produciría una **error de ejecución** (excepción)
 
@@ -271,7 +271,7 @@ Son **0**, **4**, **8**, **C**, y **0**... **¡Todos múltiplos de 4!** (Recorde
 
 En los programas que hemos probado hasta ahora, además de los **comentarios** y las **instrucciones**, aparecen unas palabras de color fuxia:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-03.png)
 
 Se denominan **directivas**. **NO son instrucciones** para el procesador. Es decir, no generan código máquina. Son **comandos** para dar **información** al programa **ensamblador**
 
@@ -288,11 +288,11 @@ La **directiva .text** sirve para indicar al ensamblador que todo lo que venga a
 	#-- segmento de código
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-04.png)
 
 Ahora lo ensamblamos...
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/seg-text-05.png)
 
 **¡¡El segmento de código está vacio!!!** Claro, no hay instrucciones. La directiva .text **NO es una instrucción** del procesador. **NO** genera código máquina
 
@@ -304,23 +304,23 @@ Si tenemos **una placa con un procesador RISC-V** podremos ejecutar nuestros pro
 
 Para **exportar el código máquina** primero es necesario **ensamblar** el programa y luego pinchar en el botón **Dump machine code** en la barra superior
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-01.png)
 
 Nos aparecerá una ventana donde elegimos el formato para el fichero ejecutable. Vamos a seleccionar en el desplegable de la derecha el formato **Hexadecimal Text**. Son las instrucciones en código máquina en caracteres ASCII para poder abrirlos con un **editor de textos** cualquiera
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-02.png)
 
 Pinchamos en el botón **Dump to file**. Nos pedirá el nombre (y directorio) del fichero. Escribirmos **contador.hex** y pinchamos en **SAVE**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-03.png)
 
-Se nos genera el fichero [contador.hex](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
+Se nos genera el fichero [contador.hex](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.hex), en el directorio indicado. Lo podemos abrir con cualquier **editor de textos**. En linux podemos usar, por ejemplo, Gedit:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-04.png)
 
 En esta **animación** se muestra el **proceso completo**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-05.gif)
 
 ¡Ya sabemos generar ficheros ejecutables, con el código máquina! :smiley::smiley:
 
@@ -328,13 +328,13 @@ En esta **animación** se muestra el **proceso completo**:
 
 Las **instrucciones** ocupan **4 bytes**, y sabemos que **SIEMPRE** están en posiciones **múltiplo de 4** (alineadas). Así, un programa con dos instrucciones se almacenará en memoria como se indica en esta figura. La primera instrucción a partir de la dirección 0x00400000 y la segunda a partir de 0x00400004:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-01.png)
 
 Sin embargo, las **direcciones de memorias** se **refieren** a **1 Byte**, pero las instrucciones ocupan **4 bytes**. Si tomamos como ejemplo la **primera instrucción**, que es **0x00128293**. ¿Cuál de esos cuatro bytes está almacenado en la dirección 0x00400000 y cuáles en las siguientes? 
 
 Esto es una cuestión de **convenio**. Cualquier orden sería válido. El **criterio** que usa el RISC-V es el de [Little endian](https://es.wikipedia.org/wiki/Endianness), que se resumen así: **El byte de menor peso se sitúa SIEMPRE en la dirección menor (la alineada)**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/little-endian-02.png)
 
 ### Exportando el código máquina como fichero binario
 
@@ -342,9 +342,9 @@ Antes hemos obtenido el fichero **contador.hex** con las instrucciones en códig
 
 En el **desplegable** seleccionamos el formato **Binary**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-06.png)
 
-Le indicamos que lo queremos **grabar** en el fichero [contador.bin](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.bin)
+Le indicamos que lo queremos **grabar** en el fichero [contador.bin](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/download/contador.bin)
 
 Se trata de un **fichero binario**. Ya **NO** lo podemos editar con un **editor de textos** normal. Tendremos que usar una herramientas que nos permite ver el contenido de archivos binarios. En linux tenemos muchas, por ejemplo el [GHex](https://wiki.gnome.org/Apps/Ghex), o el **hd** en la consola
 
@@ -366,11 +366,11 @@ hd contador.bin
 
 Nos saldrá esto:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-08.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-08.png)
 
 Vamos a analizarlo. Nuestro programa tenía **5 instrucciones**, y como cada una es de **4 bytes**, en total ocupará **20 bytes**. En la parte central vemos efectivamente los **20 bytes** del fichero: 
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-09.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-09.png)
 
 El **tamaño** del fichero binario también lo podemos comprobar ejecutando el **comando**:
 
@@ -378,13 +378,13 @@ El **tamaño** del fichero binario también lo podemos comprobar ejecutando el *
 ls -l contador.bin
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-10.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-10.png)
 
 Efectivamente es un archivo que contiene 20 bytes, con el **código máquina** de mi programa
 
 Ahora **analizamos** los bytes. Buscamos las instrucciones, para ver cómo se han guardado. Nos ponemos en modo matrix. Somos Neo :sunglasses:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/dump-11.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/dump-11.png)
 
 **¡Encontramos las instrucciones!** Pero vemos que están al **revés**. Eso es por el **convenio** usado: **little endian**. **Primero** está el **byte de menor peso**, y a continuación los siguientes. El último es el de mayor peso. Al leer el fichero binario lo estamos viendo con los pesos cambiados. Cuando lo escribimos como números empezamos escribiendo el byte de mayor peso. Pero con el convenio little endian es al revés
 
@@ -396,13 +396,13 @@ Con las **direcciones de memoria** ocurre lo mismo. El procesador usa **direccio
 
 En el **programa de ejemplo** del **contador** hemos usado nuestra **primera etiqueta**, aunque no lo sabíamos:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-01.png)
 
 Las **etiquetas** se **definen** poniendo un **nombre** en la parte izquierda terminado en **dos puntos** (:). Cuando el ensamblador encuentra la definición de una **etiqueta nueva**, calcula la **dirección de memoria** de la instrucción a continuacíon de la etiqueta y se la asigna
 
 La etiqueta **bucle** del **ejemplo** del contador  hace referencia a la **dirección de memoria** donde se encuentra la instrucción **addi x5, x5, 1**. Vamos a **ensamblar el programa** y **obtener** empíricamente cuál es esta dirección:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-02.png)
 
 Se encuentra en la dirección **0x00400008**. Por tanto, la **etiqueta bucle** representa esta dirección
 
@@ -450,7 +450,7 @@ fin:  #-- Esta etiqueta contiene la direccion de la posicion de memoria
 
 El programa en el **simulador** queda así:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-03.png)
 
 En total se han definido **5 etiquetas**: *inicio*, *etiqueta1*, *bucle*, *etiqueta2* y *fin*. La única que se está usando es *bucle*. Las otras se han definido, pero no se usan en ninguna parte del código. Esto NO es un problema
 
@@ -458,11 +458,11 @@ La etiqueta *inicio* contiene la dirección de la **primera instrucción**, que 
 
 Para **ver** los **valores** de cada etiqueta, **ensamblamos** el programa y le damos a la opción **Settings/Show Labels Windows**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-04.png)
 
 En la derecha de la ventana del segmento de código nos aparece una nueva, llamada **Labels**, que contiene las **etiquetas** que hemos definido, junto a sus **direcciones equivalente**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/etiquetas-05.png)
 
 Comprobamos que efectivamente la etiqueta *inicio* contiene la dirección de la **primera instrucción**, como esperábamos. Viendo *etiqueta2*, sabemos que la dirección de la **última instrucción** es la 0x00400010
 
@@ -472,7 +472,7 @@ A partir de ahora, si desde el código necesitamos acceder a alguna dirección d
 
 Vamos a **aprender** nuestra segunda instrucción: **add**. Con ella podemos realizar **sumas entre registros**. La **sintáxis** es:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/add-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/add-01.png)
 
 Se asigna la suma de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
 
@@ -530,21 +530,21 @@ bucle:
 
 Lo **ensamblamos**. Vamos a probarlo para comprobar que funciona. **Ejecutamos paso a paso** las 4 primeras instrucciones, pulsando cuatro veces seguidas el **botón de paso** y nos detenemos al alcanzar la instrucción **b bucle**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-01.png)
 
 Hemos completado el cálculo del primer término de la serie. El contador (x5) vale 1, y la serie (x6) vale también 1. Hasta aquí todo correcto. Activamos la visualización de los números en **decimal**
 
 Para facilitar la **depuración del código**, vamos establecer un **punto de rupturo** (Breakpoint) en el lugar en el que estamos parados ahora (la instrucción b bucle). De esta forma podemos ejecutar el programa, y cada vez que llegue a ese punto la ejecución se detiene, permitiéndonos analizar la situación. Para **activar el Breakpoin**t hay que pulsar sobre la **casilla de verificación** de la izquierda de la **instrucción b bucle**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-02.png)
 
 Ahora pulsamos el **botón de play** para ejecutar el programa. Se ejecuta la siguiente pasada del bucle y se vuelve a **detener** en el punto en el que estábamos. En la **consola** aparece el mensaje *execution paused at breakpoint: suma-enteros.s* para indicarnos que ha alcanzado el punto de parada, y que se **ha detenido**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-03.png)
 
 **Analizamos** los valores de los registros. El **contador** vale 2 (es el segundo término), y la **suma acumulada** es 3 (1 + 2 = 3). **Repetimos** el proceso varias veces, pulsando el **botón de play** hasta detenermos en un valor cualquiera, por ejemplo cuando el contador vale **10**:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-04.png)
 
 El **resultado** calculado por nuestro programa es de **55**, que es correcto. Una **forma rápida** de hacer los **cálculos** para saber que es correcto es abrir un **terminal de python**. Yo en linux uso **ipython3**, que se invoca con la siguiente línea
 
@@ -554,29 +554,29 @@ ipython3
 
 Hacemos el **cálculo de los 10 primeros números enteros** y comprobamos que es **55**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-05.png)
 
 De forma más genérica, podemos calcular el **término n-simo**, cuya fórmula es: **n * (n + 1) / 2** (La buscamos en [wikipedia](https://es.wikipedia.org/wiki/1_%2B_2_%2B_3_%2B_4_%2B_%E2%8B%AF))
 
 Por ejemplo, calculamos el valor para n = 20:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-06.png)
 
 El resultado es **210**. Ejecutamos nuestro programa hasta que **x5** valga **20** y comprobamos si el resultado es el correcto
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-07.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-07.png)
 
 **¡Funciona!** Siempre que hagamos un **programa en ensamblador** para realizar **cálculos**, es muy importante asegurarnos que los cálculos están bien hechos, comparándolo los resultados con una fuente fiable
 
 En esta **animación** vemos el proceso completo de prueba de nuestro programa
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-08.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-n-08.gif)
 
 ### Restando registros. Instrucción sub
 
 La instrucción para **restar registros** tiene la **misma sintáxis** que la instrucción add:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/sub-01.png)
 
 Se asigna la resta de los **dos registros fuentes** al **registro destino**. Algunos **ejemplos** de uso son:
 
@@ -633,11 +633,11 @@ bucle:
 ```
 Igual que con el ejemplo anterior, **ensamblamos** y ponemos un **punto de ruptura** en la última instrucción (b bucle). Le damos al **play**. Observamos que en la **primera pasada** del bucle, donde se realiza el cálculo x6 = 1 - 2, el resultado es efectivamente **-1**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-01.png)
 
 Realizamos **10 iteraciones**, por ejemplo (hasta que x5 valga 20,porque se incrementa de 2 en dos en cada pasada). Obtenemos el resultado **-10**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-02.png)
 
 Comprobamos con el **ipython3** que el resultado es correcto, evaluando esta expresión:
 
@@ -645,7 +645,7 @@ Comprobamos con el **ipython3** que el resultado es correcto, evaluando esta exp
 1-2+3-4+5-6+7-8+9-10+11-12+13-14+15-16+17-18+19-20
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/Ej-suma-resta-03.png)
 
 El **resultado** es el esperado: -10
 
@@ -662,7 +662,7 @@ donde las letras *a*, *b*, *c* y *d* representan **variables**, y *f* es el **re
 
 Lo primero que hacemos es elegir qué **registros** van a representar a **cada variable**, incluida la del resultado final *f*:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/expresiones-01.png)
 
 Suponemos que esos registros ya tiene los valores de las variables (los que sean) y ahora realizamos el **cálculo**. Un trozo de código que realiza este cálculo es el siguiente: (¡aunque hay muchas formas diferentes de hacerlo!):
 
@@ -731,7 +731,7 @@ El **programa completo** es el siguiente:
 
 Como este programa no tiene bucles infinitos, lo podemos **ejecutar directamente**. El resultado que nos calcula es 54
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/expresion-02.png)
 
 Con el **ipython3** comprobamos si este resultado es correcto. Lo hacemos con estos comandos:
 
@@ -740,7 +740,7 @@ a,b,c,d = 1,2,3,4
 f = (a + b) - c + d + 50
 ```
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/expresion-03.png)
 
 ## Actividades NO guiadas
 
@@ -748,7 +748,7 @@ Es el momento de que **practiques** los conceptos. Resuleve los siguientes ejerc
 
 ### Ejercicio 1
 
-Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
+Abre en el simulador **el programa de la suma de los números enteros**: [suma-enteros.s](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s) Responde a las siguientes preguntas:
 1. ¿Cuantas instrucciones en código máquina tiene?
 2. ¿Cuantos bytes de memoria ocupa el programa?
 3. **Completa esta tabla**, indicando la instrucción en código máquina y su dirección (alineada)
@@ -795,7 +795,7 @@ Abre en el simulador **el programa de la suma de los números enteros**: [suma-e
 
 ### Ejercicio 2
 
-1. **Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
+1. **Modifica** el programa de la suma de los números enteros ([suma-enteros.s](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L02/download/suma-enteros.s)) para realizar la suma de los números pares: 2 + 4 + 6 + 8 + 10 + ....
 
 2. ¿Cuantas instrucciones en código máquina tiene?
 
@@ -1045,7 +1045,7 @@ Así, en la primera iteración se calcula f para los valores: a=1, b=2, c=3, d=4
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

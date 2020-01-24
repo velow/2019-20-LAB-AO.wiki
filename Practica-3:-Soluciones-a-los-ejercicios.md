@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P3.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Soluciones-ejercicios/Portada/Portada-P3.png)
 
 # Práctica 3: Soluciones a los ejercicios
 
@@ -6,8 +6,8 @@
   
 ## Contenido
 
-* [Práctica 3](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#pr%C3%A1ctica-3)  
-  * [Sesión 7](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#sesi%C3%B3n-7)  
+* [Práctica 3](https://github.com/velow/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#pr%C3%A1ctica-3)  
+  * [Sesión 7](https://github.com/velow/2019-20-LAB-AO/wiki/Practica-3:-Soluciones-a-los-ejercicios#sesi%C3%B3n-7)  
     * [Ejercicio 1](#ejercicio-1)  
     * [Ejercicio 2](#ejercicio-2)  
     * [Ejercicio 3](#ejercicio-3)  
@@ -37,7 +37,7 @@
 
 ### Sesión 7
 
-Solución a los ejercicios de la [Sesión de laboratorio L7:3-1](https://github.com/myTeachingURJC/2019-20-LAB-AO/wiki/L7:-Practica-3)
+Solución a los ejercicios de la [Sesión de laboratorio L7:3-1](https://github.com/velow/2019-20-LAB-AO/wiki/L7:-Practica-3)
 
 #### Ejercicio 1
 
@@ -1532,7 +1532,7 @@ fin:    #-- Hemos terminado
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/Portada/Portada.png)
 
 # Sesión Laboratorio 4: Práctica 2-1
 
@@ -121,7 +121,7 @@ bucle:
 
 **Ensamblamos** el programa, y nos fijamos en la ventana del segmeno de código. Vemos que la instrucción de inicilización que aparece es **li x5, 20**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/constante-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/constante-01.png)
 
 En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha sustituido el identificador INICIAL por su **valor 20**. Es el mismo comportamiento que ocurre con el **#define** del **lenguaje C**
 
@@ -129,7 +129,7 @@ En el editor habíamos especificado **li x5, INICIAL**, pero el ensamblador ha s
 
 La **zona** del mapa de memoria situada en la parte superior se denomina **MMIO** (Memory mapped I/O): **Entrada/salida mapeada en memoria**. En esas direcciones se encuentran todos los **periféricos** de nuestro sistema. La **comunicación** con ellos se realiza igual que un **acceso a memoria**: Con la instrucción **store** se envía información a los periféricos y con la instrucción **load** se lee de ellos.  Pero para el RISC-V es **exactamente igual que cualquier otro acceso a memoria**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/es-01.png)
 
 El **acceso** a estas posiciones de memoria es igual que al resto de la memoria: necesitamos colocar en un registro la **dirección** en donde se encuentra el periférico. Usaremos las instrucciones de **load** y **store** para leer o escribir en el periférico respectivamente
 
@@ -137,11 +137,11 @@ El **acceso** a estas posiciones de memoria es igual que al resto de la memoria:
 
 Una manera muy utilizada para **enviar información** hacia el **exterior** es mediante los **puertos de salida** de 8 bits (aunque pueden ser de mayor cantidad de bits). Lo que se encuentra **mapeado** es un **registro**. Al hacer un **store** se escribe el valor en este registro, y sus **bits** salen al **exterior** a través de los pines
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-02.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/es-02.png)
 
 El **puerto de salida** del [RISC-V que tenemos en la FPGA](https://github.com/Obijuan/RISC-V-FPGA) está en la dirección **0xFFFF0000**, y los **8 LEDs** están conectados a este puerto. De esta forma, al escribir un valor de 8 bits en esa dirección, aparece en binario en los LEDs. Cada **bit a 1** se correponde con un **LED encendido**, y cada **bit a 0** con un **LED apagado**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-03.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/es-03.png)
 
 Así, si **escribimos** el valor **0xAA** (que en binario es 10101010) en la dirección **0xFFFF0000** se encenderán **4 leds**, correspondientes a los cuatro unos del valor 0xAA
 
@@ -195,11 +195,11 @@ Está hecho así para que el **mismo código** nos sirva tanto para probarlo en 
 
 Lo **ensamblamos** y lo **simulamos paso a paso**. Al **ejecutar el store** vemos que la ventana del segmento de datos cambia y aparece la zona de entrada/salida: **MMIO**. Comprobamos que efectivamente en la **dirección 0xFFFF0000** se ha guardado el **valor 0xAA**. También comprobamos que el **registro x5** contiene la **dirección del puerto**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/es-04.png)
 
 En esta **animación** se muestra en funcionamiento
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/es-05.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/es-05.gif)
 
 **¡Hemos enviado nuestro primer dato hacia el exterior!** En el simulador no es muy impactante... tan solo un valor escrito en la memoria. Vamos a **probarlo en un sistema real** :smiley:
 
@@ -207,7 +207,7 @@ En esta **animación** se muestra en funcionamiento
 
 Vamos a probar el programa anterior en nuestro **sistema real**. Una vez ensamblado **exportamos el código máquina** a un **fichero binario**: leds-on.bin
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/leds-01.png)
 
 Nuestro programa tiene **5 instrucciones**, por lo que ocupa **20 bytes**. Es el tamaño de nuestro fichero **leds-on.bin**
 
@@ -227,7 +227,7 @@ En [este vídeo de youtube](https://www.youtube.com/watch?v=UZmUT49Lqq0) puedes 
 
 A través del **puerto de salida** hemos controlado **8 LEDs** que estaban colocados en **línea recta**, uno detrás de otro. Un **display de 7 segmentos** está formado por **8 LEDs colocados en forma de dígito**. 7 de los leds se corresponden con los **segmentos** verticales y horizontales y el octavo es el **punto**. Esta es la pinta que tiene el componente
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-01.jpg)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-01.jpg)
 
 Se inventaron en la **década de los 60s** para mostrar números en las primeras calculadoras electrónicas. Con ellos "dibujamos" los dígitos del **0** al **9**, usando luz. Según qué segmentos se iluminen (1) ó cuales estén apagados (0), se muestran unos dígitos u otros
 
@@ -257,17 +257,17 @@ Para dibujar los dígitos necesitamos **nombrar** los diferentes **segmentos**, 
 
 Cada dígito lo controlaremos con un **bit independiente**. El **bit 0** se corresponde con el **segmento a**, el **bit 1** con el **b**,..., el **bit 6** con el **f** y finalmente el **bit 7** (de mayor peso) con el **punto**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-04.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-04.png)
 
 ### Displays de 7 segmentos en el Simulador
 
 En el **simulador RARs** tenemos acceso a **dos displays de 7 segmentos**, además de un **teclado hexadecimal**. Están accesibles desde la opción **Tools/Digital Lab Sim**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-05.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-05.png)
 
 Al abrirlo nos aparecen en la izquierda los **dos displays** de 7 segmentos y en la derecha un **teclado** de 16 teclas
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-06.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-06.png)
 
 ### Encendiendo todos los segmentos de un display
 
@@ -307,11 +307,11 @@ stop:   b stop
 ```
 Para probarlo **ensamblamos** el programa y arrancamos la herramienta de los displays. Apretamos el **botón** que pone **connect to program**
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-07.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-07.png)
 
 Los **displays están apagados**, porque todavía NO hemos ejecutado el programa. Ponemos un **Breakpoint** en la última instrucción y le damos al **play** para **ejecutar** el programa. Todos los segmentos del display derecho se ponen en rojo (y también el punto) para indicar que están encendidos
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-08.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-08.png)
 
 Según el **valor** que escribamos en **puerto del display**, se encenderán unos segmentos u otros y aparecen los diferentes **dígitos** o **caracteres**
 
@@ -324,7 +324,7 @@ iceprog -o 1M Disp-7seg-all.bin
 ```
 Veremos cómo se han **encendido todos los segmentos** de nuestro **display real**, incluido el punto. Igual que en el simulador :smile:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/L04/display-09.jpg)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/L04/display-09.jpg)
 
 En este [vídeo de youtube](https://www.youtube.com/watch?v=ZaRbTqGJs4A) vemos el proceso completo:
 
@@ -460,7 +460,7 @@ Todavía no sabemos hacer bucles así que hazlo igual que en el ejercicio anteri
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 

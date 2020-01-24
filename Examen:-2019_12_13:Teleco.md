@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-11-Examen-practicas-ASA2/Portada/Portada.png)
 
 # Examen convocatoria ordinaria: 2019-12-13. Teleco
 
@@ -18,10 +18,10 @@
 
 ## Enunciado
 
-* Aquí está disponible el [Enunciado en PDF](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-13-Examen-practicas-Teleco2/2019-12-13-exam1-AO-Enunciado.pdf)
+* Aquí está disponible el [Enunciado en PDF](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-13-Examen-practicas-Teleco2/2019-12-13-exam1-AO-Enunciado.pdf)
 * **Animación** con un **ejemplo** del funcionamiento del programa:
 
-![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-13-Examen-practicas-Teleco2/Enunciado.gif)
+![](https://github.com/velow/2019-20-LAB-AO/raw/master/wiki/Examenes/2019-12-13-Examen-practicas-Teleco2/Enunciado.gif)
 
 ## Solución comentada
 
@@ -425,7 +425,7 @@ fin:
 * [Katia Leal Algara](https://gsyc.urjc.es/~katia/)
 * [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+![](https://raw.githubusercontent.com/velow/2019-20-LAB-AO/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
 
 # Licencia
 
